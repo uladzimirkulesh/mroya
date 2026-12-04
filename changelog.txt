@@ -1,3 +1,9 @@
+2.1.1: Dec 04, 2026
+- FIX: Theme tags.
+- UPDATE: package.json.
+- UPDATE: languages/mroya.pot.
+- IMPROVEMENT: Generation of pot-files.
+
 2.1.0: Nov 20, 2026
 - NEW: Viewport settings in theme.json.
 - FIX: Viewports in section-services.php.

@@ -1,29 +1,33 @@
 {
-  "name": "mroya",
-  "version": "2.1.0",
-  "description": "Mroya WordPress Theme",
-  "author": "Uladzimir Kulesh",
-  "license": "GPL-2.0-or-later",
-  "keywords": [
-    "WordPress",
-    "Theme"
-  ],
-  "bugs": {
-    "url": "https://github.com/uladzimirkulesh/mroya/issues"
-  },
-  "homepage": "https://github.com/uladzimirkulesh/mroya#readme",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/uladzimirkulesh/mroya.git"
-  },
-  "type": "module",
-  "scripts": {
-    "build": "node build.js",
-    "watch": "node build.js --watch"
-  },
-  "devDependencies": {
-    "esbuild": "^0.28.1",
-    "esbuild-sass-plugin": "^3.7.0",
-    "sass": "^1.101.0"
-  }
+	"name": "mroya",
+	"version": "2.1.1",
+	"description": "Mroya WordPress Theme",
+	"author": "Uladzimir Kulesh",
+	"license": "GPL-2.0-or-later",
+	"keywords": [
+		"WordPress",
+		"Theme"
+	],
+	"bugs": {
+		"url": "https://github.com/uladzimirkulesh/mroya/issues"
+	},
+	"homepage": "https://github.com/uladzimirkulesh/mroya#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/uladzimirkulesh/mroya.git"
+	},
+	"type": "module",
+	"scripts": {
+		"build": "node build.js",
+		"watch": "node build.js --watch",
+		"i18n:pot": "wp i18n make-pot . languages/mroya.pot --domain=mroya --package-name=\"Mroya WordPress Theme\" --headers='{\"Language-Team\":\"Mroya Studio <hello@mroya.eu>\",\"Last-Translator\":\"Uladzimir Kulesh <hello@mroya.eu>\", \"Report-Msgid-Bugs-To\":\"hello@mroya.eu\",\"Language\":\"en_US\"}' --exclude=node_modules,build.js,vendors,.git,.gitignore,.gitattributes,README.md",
+		"i18n:update": "wp i18n update-po languages/mroya.pot languages",
+		"i18n:mo": "wp i18n make-mo languages",
+		"i18n:json": "wp i18n make-json languages"
+	},
+	"devDependencies": {
+		"esbuild": "^0.28.1",
+		"esbuild-sass-plugin": "^3.7.0",
+		"sass": "^1.101.0"
+	}
 }
