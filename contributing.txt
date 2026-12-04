@@ -20,7 +20,7 @@ Mroya is translation-ready and uses the WordPress internationalization (i18n) sy
 
 3. Type `npm install` into the command line, and press the [return] key, to install all Node.js dependencies.
 
-4. Make sure WP-CLI is available by running wp --info in your terminal.
+4. Make sure WP-CLI is available by running `wp --info` in your terminal.
 
 = Usage instructions =
 
