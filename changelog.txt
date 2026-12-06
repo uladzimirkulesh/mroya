@@ -1,3 +1,6 @@
+2.1.2: Dec 06, 2026
+- FIX: section-services.js.
+
 2.1.1: Dec 04, 2026
 - FIX: Theme tags.
 - UPDATE: package.json.

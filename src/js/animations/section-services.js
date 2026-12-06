@@ -13,55 +13,54 @@ export function sectionServices() {
 			animateItem( item );
 		} );
 	} );
-}
 
-// Animate item
-function animateItem( item ) {
-	const separator = item.querySelector( '.wp-block-separator' );
+	// Animate item
+	function animateItem( item ) {
+		const separator = item.querySelector( '.wp-block-separator' );
+		if ( ! separator ) return;
 
-	if ( ! separator ) { return; }
-
-	// Let's animate
-	const tl = gsap.timeline( {
-		scrollTrigger: {
-			trigger: item,
-			start: ScrollTrigger.defaults().start,
-			toggleActions: 'play none none none',
-			once: true,
-		}
-	} );
-
-	// Initial state of the vertical line
-	gsap.set( item, {
-		'--services-line-scale': 0,
-	} );
-
-	// Horizontal line
-	tl.fromTo(
-		separator,
-		{
-			width: 0,
-		},
-		{
-			width: '100%',
-			duration: 1.2,
-		}
-	);
-
-	// Vertical line starts at 50%
-	tl.to(
-		item,
-		{
-			'--services-line-scale': 1,
-			duration: 0.9,
-		},
-		'<0.3'
-	);
-
-	return () => {
-		// Cleanup on media query change
-		gsap.set( item, {
-			clearProps: '--services-line-scale',
+		// Let's animate
+		const tl = gsap.timeline( {
+			scrollTrigger: {
+				trigger: item,
+				start: ScrollTrigger.defaults().start,
+				toggleActions: 'play none none none',
+				once: true,
+			}
 		} );
-	};
+
+		// Initial state of the vertical line
+		gsap.set( item, {
+			'--services-line-scale': 0,
+		} );
+
+		// Horizontal line
+		tl.fromTo(
+			separator,
+			{
+				width: 0,
+			},
+			{
+				width: '100%',
+				duration: 1.2,
+			}
+		);
+
+		// Vertical line starts at 50%
+		tl.to(
+			item,
+			{
+				'--services-line-scale': 1,
+				duration: 0.9,
+			},
+			'<0.3'
+		);
+
+		return () => {
+			// Cleanup on media query change
+			gsap.set( item, {
+				clearProps: '--services-line-scale',
+			} );
+		};
+	}
 }
