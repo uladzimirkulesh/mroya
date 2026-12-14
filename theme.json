@@ -404,7 +404,7 @@
 				"color": {
 					"text": "var:preset|color|contrast-2"
 				},
-				"css": "& .wp-block-paragraph + .wp-block-heading { margin-top: var(--wp--preset--spacing--20); } & .wp-block-table.is-style-stripes { border-bottom: 1px solid var(--wp--preset--color--contrast-5) !important; }"
+				"css": "& * + .wp-block-heading { margin-top: var(--wp--preset--spacing--20); } & .wp-block-table.is-style-stripes { border-bottom: 1px solid var(--wp--preset--color--contrast-5) !important; }"
 			},
 			"core/post-excerpt": {
 				"color": {

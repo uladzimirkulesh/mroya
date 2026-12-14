@@ -171,46 +171,44 @@ function sectionServices() {
       animateItem(item);
     });
   });
-}
-function animateItem(item) {
-  const separator = item.querySelector(".wp-block-separator");
-  if (!separator) {
-    return;
-  }
-  const tl = gsap.timeline({
-    scrollTrigger: {
-      trigger: item,
-      start: ScrollTrigger.defaults().start,
-      toggleActions: "play none none none",
-      once: true
-    }
-  });
-  gsap.set(item, {
-    "--services-line-scale": 0
-  });
-  tl.fromTo(
-    separator,
-    {
-      width: 0
-    },
-    {
-      width: "100%",
-      duration: 1.2
-    }
-  );
-  tl.to(
-    item,
-    {
-      "--services-line-scale": 1,
-      duration: 0.9
-    },
-    "<0.3"
-  );
-  return () => {
-    gsap.set(item, {
-      clearProps: "--services-line-scale"
+  function animateItem(item) {
+    const separator = item.querySelector(".wp-block-separator");
+    if (!separator) return;
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: item,
+        start: ScrollTrigger.defaults().start,
+        toggleActions: "play none none none",
+        once: true
+      }
     });
-  };
+    gsap.set(item, {
+      "--services-line-scale": 0
+    });
+    tl.fromTo(
+      separator,
+      {
+        width: 0
+      },
+      {
+        width: "100%",
+        duration: 1.2
+      }
+    );
+    tl.to(
+      item,
+      {
+        "--services-line-scale": 1,
+        duration: 0.9
+      },
+      "<0.3"
+    );
+    return () => {
+      gsap.set(item, {
+        clearProps: "--services-line-scale"
+      });
+    };
+  }
 }
 
 // src/js/animations/section-testimonials.js
