@@ -22,7 +22,7 @@
 # macOS
 *.DS_Store export-ignore
 
-# Git и GitHub
+# Git and GitHub
 .git* export-ignore
 .github/ export-ignore
 .gitignore export-ignore

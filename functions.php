@@ -204,26 +204,34 @@ add_action( 'init', 'mroya_register_block_pattern_categories', 9 );
 
 if ( ! function_exists( 'mroya_related_posts' ) ) :
 	/**
-	 * Filtering the query to display related posts.
+	 * Filters the Query Loop arguments to display related posts.
 	 *
 	 * @since Mroya 1.0.0
-	 * @return $query
+	 *
+	 * @param array     $query Query vars.
+	 * @param \WP_Block $block Block instance.
+	 * @return array
 	 */
 	function mroya_related_posts( $query, \WP_Block $block ) {
-		$block_context_query = $block->context[ 'query' ];
+		$block_context_query = $block->context['query'] ?? array();
 
-		if ( isset( $block_context_query[ 'blockName' ] ) &&
-			'related-posts' === $block_context_query[ 'blockName' ]
-		) {
-			$current_post_id = get_the_ID();
-			$post_categories = get_the_category( $current_post_id );
-
-			if ( ! empty( $post_categories ) ) {
-				$query[ 'category__in' ] = wp_list_pluck( $post_categories, 'term_id' );
-			}
-
-			$query[ 'post__not_in' ] = array( $current_post_id );
+		if ( ( $block_context_query['blockName'] ?? '' ) !== 'related-posts' ) {
+			return $query;
 		}
+
+		$current_post_id = get_the_ID();
+
+		if ( ! $current_post_id ) {
+			return $query;
+		}
+
+		$post_categories = wp_get_post_categories( $current_post_id );
+
+		if ( ! is_wp_error( $post_categories ) && ! empty( $post_categories ) ) {
+			$query['category__in'] = $post_categories;
+		}
+
+		$query['post__not_in'] = array( $current_post_id );
 
 		return $query;
 	}
