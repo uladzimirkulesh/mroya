@@ -1,3 +1,6 @@
+2.1.5: Dec 23, 2026
+- IMPROVEMENT: Animations.
+
 2.1.4: Dec 22, 2026
 - IMPROVEMENT: build.js.
 - IMPROVEMENT: functions.php.

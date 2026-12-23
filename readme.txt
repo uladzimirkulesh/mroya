@@ -4,7 +4,7 @@ Contributors: Uladzimir Kulesh
 Tags: one-column, two-columns, three-columns, four-columns, grid-layout, wide-blocks, custom-colors, custom-header, custom-logo, custom-menu, featured-images, sticky-post, threaded-comments, full-site-editing, template-editing, block-patterns, block-styles, style-variations, editor-style, translation-ready, blog
 Requires at least: 7.1
 Tested up to: 7.2
-Version: 2.1.4
+Version: 2.1.5
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
