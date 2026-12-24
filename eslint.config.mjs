@@ -5,6 +5,7 @@ export default [
 	{
 		languageOptions: {
 			globals: {
+				console: 'readonly',
 				gsap: 'readonly',
 				ScrollTrigger: 'readonly',
 				SplitText: 'readonly',
@@ -12,7 +13,6 @@ export default [
 				Lenis: 'readonly',
 				Element: 'readonly',
 				IntersectionObserver: 'readonly',
-				console: 'readonly',
 			},
 		},
 		rules: {
@@ -28,9 +28,6 @@ export default [
 	{
 		ignores: [
 			'node_modules/**',
-			'vendor/**',
-			'build/**',
-			'dist/**',
 			'assets/js/**',
 		],
 	},
