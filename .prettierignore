@@ -6,7 +6,6 @@ vendor/
 vendors/
 
 # Build files
-build/
 assets/
 /style.css
 /style.min.css
