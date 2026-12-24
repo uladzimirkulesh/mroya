@@ -30,7 +30,7 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 	 * @return void
 	 */
 	function mroya_assets() {
-		$suffix = defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ? '' : '.min';
+		$suffix  = defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ? '' : '.min';
 		$version = wp_get_theme()->get( 'Version' );
 
 		// Enqueue main stylesheet.
@@ -151,7 +151,9 @@ if ( ! function_exists( 'mroya_template_part_areas' ) ) :
 	 * Registers template part areas.
 	 *
 	 * @since Mroya 1.0.0
-	 * @return void
+	 *
+	 * @param array $areas Existing template part areas.
+	 * @return array Modified template part areas.
 	 */
 	function mroya_template_part_areas( array $areas ) {
 		$areas[] = array(

@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: Uladzimir Kulesh <hello@mroya.eu>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-24T14:27:59+00:00\n"
+"POT-Creation-Date: 2026-12-24T15:34:57+00:00\n"
 "Project-Id-Version: Mroya WordPress Theme 2.1.5\n"
 "Report-Msgid-Bugs-To: hello@mroya.eu\n"
 "X-Domain: mroya\n"
@@ -40,139 +40,139 @@ msgstr ""
 msgid "https://mroya.eu/"
 msgstr ""
 
-#: functions.php:160
+#: functions.php:162
 msgid "Page header"
 msgstr ""
 
-#: functions.php:161
+#: functions.php:163
 msgid "Header area for archive pages."
 msgstr ""
 
-#: functions.php:181
+#: functions.php:183
 msgid "Page Headers"
 msgstr ""
 
-#: functions.php:182
+#: functions.php:184
 msgid "A collection of archive header patterns."
 msgstr ""
 
-#: functions.php:189
+#: functions.php:191
 msgid "Pages"
 msgstr ""
 
-#: functions.php:190
+#: functions.php:192
 msgid "A collection of full page layouts."
 msgstr ""
 
-#: functions.php:197
+#: functions.php:199
 msgid "Sections"
 msgstr ""
 
-#: functions.php:198
+#: functions.php:200
 msgid "A collection of section patterns."
 msgstr ""
 
-#: inc/theme-info.php:72
+#: inc/theme-info.php:75
 msgctxt "Theme info page title"
 msgid "Theme Information"
 msgstr ""
 
-#: inc/theme-info.php:76
+#: inc/theme-info.php:79
 msgctxt "Theme info column left title"
 msgid "Mroya Theme"
 msgstr ""
 
-#: inc/theme-info.php:78
+#: inc/theme-info.php:81
 msgctxt "Theme info page text"
 msgid "Mroya is a lightweight Full Site Editing (FSE) WordPress theme designed for building fast, modern, and professional websites. Built with performance and simplicity in mind, it provides a clean foundation without unnecessary code or bloated features, making it easy to customize and extend."
 msgstr ""
 
-#: inc/theme-info.php:80
+#: inc/theme-info.php:83
 msgctxt "Theme info column left title"
 msgid "Theme Features"
 msgstr ""
 
-#: inc/theme-info.php:83
+#: inc/theme-info.php:86
 msgctxt "Theme info page text"
 msgid "Clean and minimal design."
 msgstr ""
 
-#: inc/theme-info.php:84
+#: inc/theme-info.php:87
 msgctxt "Theme info page text"
 msgid "Full Site Editing (FSE)."
 msgstr ""
 
-#: inc/theme-info.php:85
+#: inc/theme-info.php:88
 msgctxt "Theme info page text"
 msgid "Carefully crafted patterns."
 msgstr ""
 
-#: inc/theme-info.php:86
+#: inc/theme-info.php:89
 msgctxt "Theme info page text"
 msgid "Responsive and accessible layout."
 msgstr ""
 
-#: inc/theme-info.php:87
+#: inc/theme-info.php:90
 msgctxt "Theme info page text"
 msgid "Optimized for performance."
 msgstr ""
 
-#: inc/theme-info.php:90
+#: inc/theme-info.php:93
 msgctxt "Theme info page text"
 msgid "Start building with Mroya — completely free!"
 msgstr ""
 
-#: inc/theme-info.php:93
+#: inc/theme-info.php:96
 msgctxt "Theme info page button text"
 msgid "Theme Homepage"
 msgstr ""
 
-#: inc/theme-info.php:95
+#: inc/theme-info.php:98
 msgctxt "Theme info page button text"
 msgid "Prebuild Demos"
 msgstr ""
 
-#: inc/theme-info.php:100
+#: inc/theme-info.php:103
 msgctxt "Theme info column right title"
 msgid "Mroya Premium Plugin"
 msgstr ""
 
-#: inc/theme-info.php:102
+#: inc/theme-info.php:105
 msgctxt "Theme info page text"
 msgid "Mroya Premium unlocks the full potential of the Mroya theme and its child themes with smooth, professional animations."
 msgstr ""
 
-#: inc/theme-info.php:104
+#: inc/theme-info.php:107
 msgctxt "Theme info column left title"
 msgid "Plugin Features"
 msgstr ""
 
-#: inc/theme-info.php:107
+#: inc/theme-info.php:110
 msgctxt "Theme info page text"
 msgid "Advanced GSAP-powered animations."
 msgstr ""
 
-#: inc/theme-info.php:108
+#: inc/theme-info.php:111
 msgctxt "Theme info page text"
 msgid "Scroll-based and interactive effects."
 msgstr ""
 
-#: inc/theme-info.php:109
+#: inc/theme-info.php:112
 msgctxt "Theme info page text"
 msgid "Continuous updates and new features."
 msgstr ""
 
-#: inc/theme-info.php:110
+#: inc/theme-info.php:113
 msgctxt "Theme info page text"
 msgid "Priority email support."
 msgstr ""
 
-#: inc/theme-info.php:113
+#: inc/theme-info.php:116
 msgctxt "Theme info page text"
 msgid "Upgrade to Premium and make your website unforgettable!"
 msgstr ""
 
-#: inc/theme-info.php:116
+#: inc/theme-info.php:119
 msgctxt "Theme info page button text"
 msgid "Purchase Now"
 msgstr ""

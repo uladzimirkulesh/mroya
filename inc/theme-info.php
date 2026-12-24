@@ -20,15 +20,17 @@ if ( ! function_exists( 'mroya_theme_info_styles' ) ) {
 	 * Enqueue theme info styles.
 	 *
 	 * @since Mroya 1.0.0
+	 *
+	 * @param string $hook The current admin page.
 	 * @return void
 	 */
 	function mroya_theme_info_styles( $hook ) {
-		if ( 'appearance_page_mroya-theme' != $hook ) {
+		if ( 'appearance_page_mroya-theme' !== $hook ) {
 			return;
 		}
 
 		$suffix = defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ? '' : '.min';
-		$src = 'assets/css/admin' . $suffix . '.css';
+		$src    = 'assets/css/admin' . $suffix . '.css';
 
 		// Enqueue admin stylesheet.
 		wp_enqueue_style(
@@ -64,7 +66,8 @@ if ( ! function_exists( 'mroya_theme_info_page' ) ) {
 	 * Adds theme info page.
 	 *
 	 * @since Mroya 1.0.0
-	 * @return html
+	 *
+	 * @return void
 	 */
 	function mroya_theme_info_page() {
 		?>
