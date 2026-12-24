@@ -2,7 +2,6 @@
 Query Item
 -------------------------------------------------------*/
 .wp-block-query {
-
 	.wp-block-post {
 		position: relative;
 	}
@@ -12,7 +11,6 @@ Query Item
 		opacity: inherit;
 
 		a {
-
 			img {
 				height: 100%;
 				transform: scale(1);
@@ -22,7 +20,6 @@ Query Item
 			&:hover,
 			&:focus,
 			&:active {
-
 				img {
 					transform: scale(1.04);
 				}
@@ -48,7 +45,6 @@ Query Item
 Sticky post
 */
 .post.sticky {
-
 	.wp-block-post-title a {
 		position: relative;
 

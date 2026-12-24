@@ -68,10 +68,8 @@ Animation for pagination arrows
 }
 
 .wp-block-query-pagination-previous {
-
 	&:hover,
 	&:focus {
-
 		.wp-block-query-pagination-previous-arrow {
 			transform: translateX(-0.25rem);
 		}
@@ -79,10 +77,8 @@ Animation for pagination arrows
 }
 
 .wp-block-query-pagination-next {
-
 	&:hover,
 	&:focus {
-
 		.wp-block-query-pagination-next-arrow {
 			transform: translateX(0.25rem);
 		}

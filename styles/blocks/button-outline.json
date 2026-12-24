@@ -3,9 +3,7 @@
 	"version": 3,
 	"title": "Outline",
 	"slug": "outline",
-	"blockTypes": [
-		"core/button"
-	],
+	"blockTypes": ["core/button"],
 	"styles": {
 		"color": {
 			"text": "var:preset|color|contrast",

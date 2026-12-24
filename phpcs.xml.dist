@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<ruleset name="Mroya Studio">
+    <description>WordPress Coding Standards for Mroya Studio.</description>
+
+    <!-- Scan PHP files in the project. -->
+    <file>.</file>
+    <arg name="extensions" value="php"/>
+    <arg name="basepath" value="."/>
+
+    <!-- Exclude third-party and generated files. -->
+    <exclude-pattern>*/node_modules/*</exclude-pattern>
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/.git/*</exclude-pattern>
+	<exclude-pattern>inc/class-tgm-plugin-activation.php</exclude-pattern>
+
+    <!-- WordPress Coding Standards. -->
+    <rule ref="WordPress"/>
+</ruleset>

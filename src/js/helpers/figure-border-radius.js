@@ -6,7 +6,9 @@ export function setFigureBorderRadius() {
 
 	imgFigures.forEach( ( imgFigure ) => {
 		const img = imgFigure.querySelector( 'img' );
-		if ( ! img ) return;
+		if ( ! img ) {
+			return;
+		}
 
 		const applyBorderRadius = () => {
 			const borderRadius = window.getComputedStyle( img ).borderRadius;

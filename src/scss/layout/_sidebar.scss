@@ -38,7 +38,10 @@ Sidebar
 		height: 100%;
 		z-index: 10;
 		overflow-y: auto;
-		background-color: var(--wp--custom--color--sidebar--background, var(--wp--preset--color--base));
+		background-color: var(
+			--wp--custom--color--sidebar--background,
+			var(--wp--preset--color--base)
+		);
 
 		@include mixins.media("break-mobile") {
 			max-width: 27rem;
@@ -50,7 +53,6 @@ Sidebar
 Sidebar animations
 */
 body:not(.editor-styles-wrapper) {
-
 	.sidebar {
 		visibility: hidden;
 		pointer-events: none;
@@ -74,7 +76,6 @@ body:not(.editor-styles-wrapper) {
 			pointer-events: auto;
 
 			.sidebar {
-
 				// Overlay
 				&__overlay {
 					opacity: 1;
@@ -94,7 +95,6 @@ body:not(.editor-styles-wrapper) {
 			transition: visibility 0.3s ease-in-out;
 
 			.sidebar {
-
 				// Overlay
 				&__overlay {
 					opacity: 0;
@@ -133,7 +133,6 @@ Sidebar opener
 	&:hover,
 	&:focus,
 	&:active {
-
 		&::after {
 			animation: 0.25s buttonScale ease-in-out;
 		}
@@ -171,7 +170,6 @@ Sidebar opener
 Sidebar opener animations
 */
 body:not(.editor-styles-wrapper) {
-
 	.sidebar-opener {
 		opacity: 0;
 		transform: translateY(50%);
@@ -183,7 +181,6 @@ body:not(.editor-styles-wrapper) {
 Animation for button fade-in-up
 */
 @keyframes buttonFadeInUp {
-
 	0% {
 		opacity: 0;
 		transform: translateY(50%);
@@ -199,7 +196,6 @@ Animation for button fade-in-up
 Animation for button scale
 */
 @keyframes buttonScale {
-
 	0% {
 		transform: scale(1);
 	}

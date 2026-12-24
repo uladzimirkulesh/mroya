@@ -4,7 +4,9 @@
     const imgFigures = document.querySelectorAll(".wp-block-image, .wp-block-post-featured-image");
     imgFigures.forEach((imgFigure) => {
       const img = imgFigure.querySelector("img");
-      if (!img) return;
+      if (!img) {
+        return;
+      }
       const applyBorderRadius = () => {
         const borderRadius = window.getComputedStyle(img).borderRadius;
         imgFigure.style.borderRadius = borderRadius;
@@ -22,7 +24,9 @@
     const body = document.querySelector("body");
     const main = body?.querySelector("main");
     const sidebar = body?.querySelector(".sidebar");
-    if (!sidebar || !main) return;
+    if (!sidebar || !main) {
+      return;
+    }
     const sidebarOpenButton = document.createElement("button");
     sidebarOpenButton.className = "sidebar-opener";
     sidebarOpenButton.setAttribute("type", "button");
@@ -50,8 +54,8 @@
         } else {
           openSidebar();
         }
-        sidebarToggles.forEach((toggle2) => {
-          toggle2.setAttribute("aria-expanded", toggle2.getAttribute("aria-expanded") === "false" ? "true" : "false");
+        sidebarToggles.forEach((toggleEl) => {
+          toggleEl.setAttribute("aria-expanded", toggleEl.getAttribute("aria-expanded") === "false" ? "true" : "false");
         });
       });
     });
@@ -64,7 +68,9 @@
       }
     });
     const footer = document.querySelector(".footer");
-    if (!footer) return;
+    if (!footer) {
+      return;
+    }
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {

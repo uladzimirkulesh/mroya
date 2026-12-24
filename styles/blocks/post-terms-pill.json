@@ -3,9 +3,7 @@
 	"version": 3,
 	"title": "Pill",
 	"slug": "pill",
-	"blockTypes": [
-		"core/post-terms"
-	],
+	"blockTypes": ["core/post-terms"],
 	"styles": {
 		"color": {
 			"text": "rgb(255, 255, 255)"

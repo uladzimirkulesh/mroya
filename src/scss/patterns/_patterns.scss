@@ -13,9 +13,7 @@ Patterns
 
 	// Section "Services"
 	&--services {
-
 		.services-list__item::after {
-
 			@include mixins.media("break-medium", max) {
 				display: none;
 			}

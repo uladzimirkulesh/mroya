@@ -1,25 +1,15 @@
 /* src/scss/animations.scss */
-html.has-animations {
-}
 html.has-animations .section--contact .wp-block-cover__image-background {
   transform: scale(1.05);
-}
-html.has-animations {
 }
 html.has-animations .section--contacts .section__text > * {
   opacity: 0.2;
 }
-html.has-animations {
-}
 html.has-animations .section--features .featured-list__item {
   visibility: hidden;
 }
-html.has-animations {
-}
 html.has-animations .section--testimonials .testimonials-list__item {
   visibility: hidden;
-}
-html.has-animations {
 }
 html.has-animations .section--services .services-list__item {
   --services-line-scale: 0;
@@ -28,37 +18,23 @@ html.has-animations .section--services .services-list__item::after {
   transform: scaleY(var(--services-line-scale));
   transform-origin: top center;
 }
-html.has-animations {
-}
 html.has-animations .section--mission .wp-block-cover__image-background {
   transform: scale(1.05);
-}
-html.has-animations {
 }
 html.has-animations .section--clients .clients-list__item {
   visibility: hidden;
 }
-html.has-animations {
-}
 html.has-animations .section--team .members-list__item {
   visibility: hidden;
-}
-html.has-animations {
 }
 html.has-animations .section--about .section__text > * {
   opacity: 0.2;
 }
-html.has-animations {
-}
 html.has-animations .section--awards .awards-list > * {
   visibility: hidden;
 }
-html.has-animations {
-}
 html.has-animations .section--keep-reading .wp-block-post {
   visibility: hidden;
-}
-html.has-animations {
 }
 html.has-animations .blog .wp-block-post-template.is-layout-grid .wp-block-post,
 html.has-animations .archive .wp-block-post-template.is-layout-grid .wp-block-post,

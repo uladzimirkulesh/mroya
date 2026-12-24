@@ -6,6 +6,9 @@ export function sectionAbout() {
 
 	sections.forEach( ( section ) => {
 		const text = section.querySelector( '.section__text' );
-		text && gsap.effects.revealTextWords( text );
+
+		if ( text ) {
+			gsap.effects.revealTextWords( text );
+		}
 	} );
 }

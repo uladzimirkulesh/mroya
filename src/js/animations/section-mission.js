@@ -6,6 +6,9 @@ export function sectionMission() {
 
 	sections.forEach( ( section ) => {
 		const img = section.querySelector( '.wp-block-cover__image-background' );
-		img && gsap.effects.parallax( img, { parent: section } );
+
+		if ( img ) {
+			gsap.effects.parallax( img, { parent: section } );
+		}
 	} );
 }

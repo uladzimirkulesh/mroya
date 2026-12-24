@@ -3,9 +3,7 @@
 	"version": 3,
 	"title": "Outline 2",
 	"slug": "outline-2",
-	"blockTypes": [
-		"core/button"
-	],
+	"blockTypes": ["core/button"],
 	"styles": {
 		"color": {
 			"text": "rgb(255, 255, 255)",

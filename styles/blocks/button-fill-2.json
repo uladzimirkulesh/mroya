@@ -3,9 +3,7 @@
 	"version": 3,
 	"title": "Fill 2",
 	"slug": "fill-2",
-	"blockTypes": [
-		"core/button"
-	],
+	"blockTypes": ["core/button"],
 	"styles": {
 		"color": {
 			"text": "rgb(255, 255, 255)",

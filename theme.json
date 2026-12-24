@@ -1204,12 +1204,12 @@
 	"customTemplates": [
 		{
 			"name": "blank",
-			"postTypes": [ "page" ],
+			"postTypes": ["page"],
 			"title": "Blank template"
 		},
 		{
 			"name": "blank-2",
-			"postTypes": [ "page" ],
+			"postTypes": ["page"],
 			"title": "Blank template (style 2)"
 		}
 	]

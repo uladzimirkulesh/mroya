@@ -4,10 +4,8 @@
 Navigation
 -------------------------------------------------------*/
 .wp-block-navigation {
-
 	// Item
 	.wp-block-navigation-item {
-
 		.wp-block-navigation-item__content {
 			text-underline-offset: 0.25em;
 			text-decoration-color: transparent;
@@ -22,7 +20,6 @@ Navigation
 		}
 
 		&.current-menu-item {
-
 			> .wp-block-navigation-item__content {
 				text-decoration: underline;
 				text-underline-offset: 0.15em;
@@ -33,9 +30,7 @@ Navigation
 
 	// Submenu container
 	.has-child {
-
 		.wp-block-navigation__submenu-container {
-
 			&.has-background {
 				border: none;
 			}
@@ -55,7 +50,6 @@ Navigation
 
 			// Submenu item
 			> .wp-block-navigation-item {
-
 				> .wp-block-navigation-item__content {
 					padding: 0.375rem 1.25rem;
 				}
@@ -87,9 +81,7 @@ Navigation
 Mobile menu
 -------------------------------------------------------*/
 .navigation-overlay {
-
 	.wp-block-navigation {
-
 		// Item
 		.wp-block-navigation-item__content {
 			line-height: var(--wp--style--block-gap);
@@ -100,14 +92,19 @@ Mobile menu
 
 			> .wp-block-navigation-item > .wp-block-navigation-item__content {
 				font-size: var(--wp--preset--font-size--xxx-large);
-				line-height: var(--wp--custom--typography--line-height--xxx-large, inherit);
-				letter-spacing: var(--wp--custom--typography--letter-spacing--xxx-large, inherit);
+				line-height: var(
+					--wp--custom--typography--line-height--xxx-large,
+					inherit
+				);
+				letter-spacing: var(
+					--wp--custom--typography--letter-spacing--xxx-large,
+					inherit
+				);
 			}
 		}
 
 		// Submenu container
 		.has-child.open-always {
-
 			.wp-block-navigation__submenu-container {
 				padding-top: 0.375rem;
 
@@ -128,11 +125,8 @@ Mobile menu
 Change mobile breaking point from 600px to 1200px
 -------------------------------------------------------*/
 .wp-block-navigation__responsive-container {
-
 	@include mixins.media("break-small") {
-
 		&:not(.hidden-by-default) {
-
 			&:not(.is-menu-open) {
 				display: none;
 
@@ -144,7 +138,6 @@ Change mobile breaking point from 600px to 1200px
 
 		// Overlay menu
 		&.is-menu-open {
-
 			// Override breakpoint-inherited submenu rules
 			.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container {
 				right: auto;
@@ -154,9 +147,7 @@ Change mobile breaking point from 600px to 1200px
 	}
 
 	@include mixins.media("break-wide") {
-
 		&:not(.hidden-by-default) {
-
 			&:not(.is-menu-open) {
 				display: block;
 
@@ -168,7 +159,6 @@ Change mobile breaking point from 600px to 1200px
 
 		// Overlay menu
 		&.is-menu-open {
-
 			// Override breakpoint-inherited submenu rules
 			.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container {
 				left: 0;
@@ -181,9 +171,7 @@ Change mobile breaking point from 600px to 1200px
 Button to open the menu
 */
 .wp-block-navigation__responsive-container-open {
-
 	&:not(.always-shown) {
-
 		@include mixins.media("break-small") {
 			display: flex;
 		}

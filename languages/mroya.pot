@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: Uladzimir Kulesh <hello@mroya.eu>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-23T12:05:58+00:00\n"
+"POT-Creation-Date: 2026-12-24T14:27:59+00:00\n"
 "Project-Id-Version: Mroya WordPress Theme 2.1.5\n"
 "Report-Msgid-Bugs-To: hello@mroya.eu\n"
 "X-Domain: mroya\n"
@@ -36,7 +36,7 @@ msgstr ""
 
 #. Author URI of the theme
 #: style.css:6
-#: patterns/footer.php:113
+#: patterns/footer.php:114
 msgid "https://mroya.eu/"
 msgstr ""
 
@@ -274,7 +274,7 @@ msgid "© 2026, Mroya Theme"
 msgstr ""
 
 #. translators: Footer developer credit text.
-#: patterns/footer.php:112
+#: patterns/footer.php:113
 #, php-format
 msgid "Design by %s"
 msgstr ""
@@ -722,36 +722,36 @@ msgid "Contacts"
 msgstr ""
 
 #. translators: "Contact phone" text.
-#: patterns/section-contacts.php:82
+#: patterns/section-contacts.php:83
 #, php-format
 msgid "Phone: %s"
 msgstr ""
 
-#: patterns/section-contacts.php:83
+#: patterns/section-contacts.php:84
 msgid "tel:42012345678"
 msgstr ""
 
 #. translators: "Contact mail" text.
-#: patterns/section-contacts.php:91
+#: patterns/section-contacts.php:95
 #, php-format
 msgid "Email: %s"
 msgstr ""
 
-#: patterns/section-contacts.php:92
+#: patterns/section-contacts.php:96
 msgid "mailto:hello@yoursite.com"
 msgstr ""
 
-#: patterns/section-contacts.php:111
+#: patterns/section-contacts.php:117
 msgctxt "Contacts list item title"
 msgid "Working Hours"
 msgstr ""
 
-#: patterns/section-contacts.php:117
+#: patterns/section-contacts.php:123
 msgctxt "Contacts list item text"
 msgid "Mon–Sat: 9am to 5pm"
 msgstr ""
 
-#: patterns/section-contacts.php:121
+#: patterns/section-contacts.php:127
 msgctxt "Contacts list item text"
 msgid "Sunday – Closed"
 msgstr ""
@@ -1328,10 +1328,10 @@ msgctxt "Pattern title"
 msgid "Single posts with featured image"
 msgstr ""
 
-#: assets/js/screen.js:29
-#: assets/js/screen.js:30
-#: src/js/layout/sidebar.js:14
-#: src/js/layout/sidebar.js:15
+#: assets/js/screen.js:33
+#: assets/js/screen.js:34
+#: src/js/layout/sidebar.js:16
+#: src/js/layout/sidebar.js:17
 msgid "Open Sidebar"
 msgstr ""
 

@@ -11,9 +11,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define('MROYA_URI',      'https://mroya.eu/portfolio/mroya');
-define('MROYA_SHOWCASE',    'https://mroya.eu/portfolio/mroya/#showcase');
-define('MROYA_PURCHASE', 'https://mroya.eu/portfolio/mroya/#purchase');
+define( 'MROYA_URI', 'https://mroya.eu/portfolio/mroya' );
+define( 'MROYA_SHOWCASE', 'https://mroya.eu/portfolio/mroya/#showcase' );
+define( 'MROYA_PURCHASE', 'https://mroya.eu/portfolio/mroya/#purchase' );
 
 if ( ! function_exists( 'mroya_theme_info_styles' ) ) {
 	/**
@@ -22,7 +22,7 @@ if ( ! function_exists( 'mroya_theme_info_styles' ) ) {
 	 * @since Mroya 1.0.0
 	 * @return void
 	 */
-	function mroya_theme_info_styles( $hook ){
+	function mroya_theme_info_styles( $hook ) {
 		if ( 'appearance_page_mroya-theme' != $hook ) {
 			return;
 		}
@@ -44,7 +44,7 @@ if ( ! function_exists( 'mroya_theme_info_styles' ) ) {
 		);
 	}
 }
-add_action( 'admin_enqueue_scripts', 'mroya_theme_info_styles');
+add_action( 'admin_enqueue_scripts', 'mroya_theme_info_styles' );
 
 if ( ! function_exists( 'mroya_create_admin_menu_item' ) ) {
 	/**

@@ -5,14 +5,16 @@ export function initSidebar() {
 	const body = document.querySelector( 'body' );
 	const main = body?.querySelector( 'main' );
 	const sidebar = body?.querySelector( '.sidebar' );
-	if ( ! sidebar || ! main ) return;
+	if ( ! sidebar || ! main ) {
+		return;
+	}
 
 	// Add sidebar opener
 	const sidebarOpenButton = document.createElement( 'button' );
 	sidebarOpenButton.className = 'sidebar-opener';
 	sidebarOpenButton.setAttribute( 'type', 'button' );
 	sidebarOpenButton.setAttribute( 'aria-label', wp.i18n.__( 'Open Sidebar', 'mroya' ) );
-	sidebarOpenButton.innerHTML = `<span>${ wp.i18n.__( 'Open Sidebar' , 'mroya' ) }</span>`;
+	sidebarOpenButton.innerHTML = `<span>${ wp.i18n.__( 'Open Sidebar', 'mroya' ) }</span>`;
 	main.appendChild( sidebarOpenButton );
 
 	// Animate sidebar
@@ -46,8 +48,8 @@ export function initSidebar() {
 				openSidebar();
 			}
 
-			sidebarToggles.forEach( ( toggle ) => {
-				toggle.setAttribute( 'aria-expanded', toggle.getAttribute( 'aria-expanded' ) === 'false' ? 'true' : 'false' );
+			sidebarToggles.forEach( ( toggleEl ) => {
+				toggleEl.setAttribute( 'aria-expanded', toggleEl.getAttribute( 'aria-expanded' ) === 'false' ? 'true' : 'false' );
 			} );
 		} );
 	} );
@@ -65,7 +67,9 @@ export function initSidebar() {
 
 	// Hide sidebar opener
 	const footer = document.querySelector( '.footer' );
-	if ( ! footer ) return;
+	if ( ! footer ) {
+		return;
+	}
 
 	const observer = new IntersectionObserver(
 		( entries ) => {
@@ -81,7 +85,7 @@ export function initSidebar() {
 			root: null,
 			threshold: 0,
 			rootMargin: '0px 0px -10px 0px',
-		}
+		},
 	);
 
 	observer.observe( footer );

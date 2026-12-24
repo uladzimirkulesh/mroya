@@ -6,6 +6,9 @@ export function sectionTestimonials() {
 
 	sections.forEach( ( section ) => {
 		const cards = section.querySelectorAll( '.testimonials-list__item' );
-		cards?.length && gsap.effects.fadeInUpBatch( cards );
+
+		if ( cards?.length ) {
+			gsap.effects.fadeInUpBatch( cards );
+		}
 	} );
 }

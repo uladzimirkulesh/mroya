@@ -32,7 +32,6 @@ Theme layout
 
 	// Change "main" position based on "header"
 	&:has(.header.is-overlaid) {
-
 		> main {
 			grid-row: 1/3;
 		}
@@ -44,7 +43,6 @@ Theme layout
 
 	// Change "main" position based on "footer"
 	&:has(.footer.is-overlaid) {
-
 		> main {
 			grid-row: 2/4;
 		}
@@ -56,7 +54,6 @@ Theme layout
 
 	// Change "main" position based on "header" and "footer"
 	&:has(.header.is-overlaid):has(.footer.is-overlaid) {
-
 		> main {
 			grid-row: 1/4;
 		}
@@ -74,7 +71,6 @@ Theme layout
 }
 
 :root .is-root-container:not(.wp-block-post-content):not(.wp-site-blocks) {
-
 	> main {
 		min-height: 100vh;
 		min-height: 100dvh;

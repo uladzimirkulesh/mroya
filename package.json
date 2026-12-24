@@ -18,16 +18,28 @@
 	},
 	"type": "module",
 	"scripts": {
-		"build": "node build.js",
 		"watch": "node build.js --watch",
+		"build": "node build.js",
+		"lint:js": "eslint .",
+		"lint:js:fix": "eslint . --fix",
+		"lint:php": "phpcs",
+		"lint:php:fix": "phpcbf",
+		"format:check": "prettier . --check",
+		"format": "prettier . --write",
 		"i18n:pot": "wp i18n make-pot . languages/mroya.pot --domain=mroya --package-name=\"Mroya WordPress Theme\" --headers='{\"Language-Team\":\"Mroya Studio <hello@mroya.eu>\",\"Last-Translator\":\"Uladzimir Kulesh <hello@mroya.eu>\", \"Report-Msgid-Bugs-To\":\"hello@mroya.eu\",\"Language\":\"en_US\"}' --exclude=node_modules,build.js,vendors,.git,.gitignore,.gitattributes,README.md",
 		"i18n:update": "wp i18n update-po languages/mroya.pot languages",
 		"i18n:mo": "wp i18n make-mo languages",
-		"i18n:json": "wp i18n make-json languages"
+		"i18n:json": "wp i18n make-json languages",
+		"lint:all": "npm run lint:js && npm run format:check && npm run lint:php",
+		"build:all": "npm run build && npm run i18n:pot"
 	},
 	"devDependencies": {
-		"esbuild": "^0.28.1",
+		"@wordpress/eslint-plugin": "^30.0.1",
+		"@wordpress/prettier-config": "^5.4.1",
+		"esbuild": "^0.28.2",
 		"esbuild-sass-plugin": "^3.7.0",
-		"sass": "^1.101.0"
+		"eslint": "^10.17.0",
+		"prettier": "^3.10.3",
+		"sass": "^1.109.0"
 	}
 }

@@ -38,14 +38,18 @@ function run( fns ) {
 
 function init() {
 	// No class means no hidden start states.
-	if ( ! root.classList.contains( 'has-animations' ) ) return;
+	if ( ! root.classList.contains( 'has-animations' ) ) {
+		return;
+	}
 
 	run( animations );
 }
 
 // Wait for fonts (text line splitting depends on them), but not forever.
 function whenFontsReady() {
-	if ( ! document.fonts?.ready ) return Promise.resolve();
+	if ( ! document.fonts?.ready ) {
+		return Promise.resolve();
+	}
 
 	return Promise.race( [
 		document.fonts.ready,
@@ -68,5 +72,7 @@ if ( document.readyState === 'loading' ) {
 
 // Images change the layout, so recalculate the scroll positions once loaded.
 window.addEventListener( 'load', () => {
-	if ( window.ScrollTrigger ) ScrollTrigger.refresh();
+	if ( window.ScrollTrigger ) {
+		ScrollTrigger.refresh();
+	}
 } );

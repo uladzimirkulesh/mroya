@@ -1,15 +1,13 @@
 /*-------------------------------------------------------
 Section "Services"
 -------------------------------------------------------*/
-.section--services {
-
+html.has-animations .section--services {
 	.services-list {
-
 		&__item {
 			--services-line-scale: 0;
 
 			&::after {
-				transform: scaleY( var( --services-line-scale ) );
+				transform: scaleY(var(--services-line-scale));
 				transform-origin: top center;
 			}
 		}

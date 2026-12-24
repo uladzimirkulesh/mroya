@@ -106,12 +106,15 @@
 				<!-- /wp:paragraph -->
 
 				<!-- wp:paragraph {"className":"footer__developer"} -->
-				<p class="footer__developer"><?php
-				printf(
-					/* translators: Footer developer credit text. */
-					esc_html__( 'Design by %s', 'mroya' ),
-					'<a href="' . esc_url( __( 'https://mroya.eu/', 'mroya' ) ) . '" target="_blank">Mroya Studio</a>' )
-				?></p>
+				<p class="footer__developer">
+					<?php
+					printf(
+						/* translators: Footer developer credit text. */
+						esc_html__( 'Design by %s', 'mroya' ),
+						'<a href="' . esc_url( __( 'https://mroya.eu/', 'mroya' ) ) . '" target="_blank">Mroya Studio</a>'
+					)
+					?>
+				</p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->

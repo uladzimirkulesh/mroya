@@ -1,25 +1,33 @@
 (() => {
   // src/js/animations/page-archive.js
   function pageArchive() {
-    if (!document.body.classList.contains("blog") && !document.body.classList.contains("archive") && !document.body.classList.contains("search")) return;
+    if (!document.body.classList.contains("blog") && !document.body.classList.contains("archive") && !document.body.classList.contains("search")) {
+      return;
+    }
     const posts = gsap.utils.toArray(".wp-block-post-template.is-layout-grid .wp-block-post");
-    posts?.length && gsap.effects.fadeInUpBatch(posts, { batchMax: 3 });
+    if (posts.lengt) {
+      gsap.effects.fadeInUpBatch(posts, { batchMax: 3 });
+    }
   }
 
   // src/js/animations/page-singular.js
   function pageSingular() {
-    if (!document.body.classList.contains("wp-singular")) return;
+    if (!document.body.classList.contains("wp-singular")) {
+      return;
+    }
     const entry = document.querySelector(".entry");
     const featuredImg = entry?.querySelector(".wp-block-cover");
     const img = featuredImg?.querySelector(".wp-block-cover__image-background");
-    img && gsap.effects.parallax(img, {
-      yFrom: 0,
-      yTo: 5,
-      scaleFrom: 1,
-      scaleTo: 1.04,
-      parent: featuredImg,
-      start: "top top"
-    });
+    if (img) {
+      gsap.effects.parallax(img, {
+        yFrom: 0,
+        yTo: 5,
+        scaleFrom: 1,
+        scaleTo: 1.04,
+        parent: featuredImg,
+        start: "top top"
+      });
+    }
   }
 
   // src/js/animations/section-about.js
@@ -27,7 +35,9 @@
     const sections = gsap.utils.toArray(".section--about");
     sections.forEach((section) => {
       const text = section.querySelector(".section__text");
-      text && gsap.effects.revealTextWords(text);
+      if (text) {
+        gsap.effects.revealTextWords(text);
+      }
     });
   }
 
@@ -37,7 +47,9 @@
     sections.forEach((section) => {
       const awardsBlock = section.querySelector(".awards-list");
       const awards = awardsBlock?.children;
-      if (!awards.length) return;
+      if (!awards.length) {
+        return;
+      }
       ScrollTrigger.create({
         trigger: awardsBlock,
         start: ScrollTrigger.defaults().start,
@@ -55,7 +67,9 @@
     const sections = gsap.utils.toArray(".section--clients");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".clients-list__item");
-      cards?.length && gsap.effects.fadeInUpBatch(cards);
+      if (cards?.length) {
+        gsap.effects.fadeInUpBatch(cards);
+      }
     });
   }
 
@@ -64,7 +78,9 @@
     const sections = gsap.utils.toArray(".section--contact");
     sections.forEach((section) => {
       const img = section.querySelector(".wp-block-cover__image-background");
-      img && gsap.effects.parallax(img, { parent: section });
+      if (img) {
+        gsap.effects.parallax(img, { parent: section });
+      }
     });
   }
 
@@ -73,7 +89,9 @@
     const sections = gsap.utils.toArray(".section--contacts");
     sections.forEach((section) => {
       const text = section.querySelector(".section__text");
-      text && gsap.effects.revealTextWords(text);
+      if (text) {
+        gsap.effects.revealTextWords(text);
+      }
     });
   }
 
@@ -82,7 +100,9 @@
     const sections = gsap.utils.toArray(".section--features");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".featured-list__item");
-      cards?.length && gsap.effects.fadeInUpBatch(cards);
+      if (cards?.length) {
+        gsap.effects.fadeInUpBatch(cards);
+      }
     });
   }
 
@@ -91,14 +111,16 @@
     const sections = gsap.utils.toArray(".section--hero");
     sections.forEach((section) => {
       const img = section.querySelector(".wp-block-cover__image-background");
-      img && gsap.effects.parallax(img, {
-        yFrom: 0,
-        yTo: 5,
-        scaleFrom: 1,
-        scaleTo: 1.04,
-        parent: section,
-        start: "top top"
-      });
+      if (img) {
+        gsap.effects.parallax(img, {
+          yFrom: 0,
+          yTo: 5,
+          scaleFrom: 1,
+          scaleTo: 1.04,
+          parent: section,
+          start: "top top"
+        });
+      }
     });
   }
 
@@ -124,14 +146,16 @@
     const sections = gsap.utils.toArray(".section--hero-3");
     sections.forEach((section) => {
       const img = section.querySelector(".wp-block-cover__image-background");
-      img && gsap.effects.parallax(img, {
-        yFrom: 0,
-        yTo: 5,
-        scaleFrom: 1,
-        scaleTo: 1.04,
-        parent: section,
-        start: "top top"
-      });
+      if (img) {
+        gsap.effects.parallax(img, {
+          yFrom: 0,
+          yTo: 5,
+          scaleFrom: 1,
+          scaleTo: 1.04,
+          parent: section,
+          start: "top top"
+        });
+      }
     });
   }
 
@@ -140,7 +164,9 @@
     const sections = gsap.utils.toArray(".section--keep-reading");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".wp-block-post");
-      cards?.length && gsap.effects.fadeInUpBatch(cards);
+      if (cards?.length) {
+        gsap.effects.fadeInUpBatch(cards);
+      }
     });
   }
 
@@ -149,7 +175,9 @@
     const sections = gsap.utils.toArray(".section--mission");
     sections.forEach((section) => {
       const img = section.querySelector(".wp-block-cover__image-background");
-      img && gsap.effects.parallax(img, { parent: section });
+      if (img) {
+        gsap.effects.parallax(img, { parent: section });
+      }
     });
   }
 
@@ -158,7 +186,9 @@
     const sections = gsap.utils.toArray(".section--team");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".members-list__item");
-      cards?.length && gsap.effects.fadeInUpBatch(cards);
+      if (cards?.length) {
+        gsap.effects.fadeInUpBatch(cards);
+      }
     });
   }
 
@@ -168,13 +198,17 @@
     sections.forEach((section) => {
       const servicesList = section.querySelector(".services-list");
       const items = servicesList?.querySelectorAll(".services-list__item");
-      servicesList && items.forEach((item) => {
-        animateItem(item);
-      });
+      if (servicesList) {
+        items.forEach((item) => {
+          animateItem(item);
+        });
+      }
     });
     function animateItem(item) {
       const separator = item.querySelector(".wp-block-separator");
-      if (!separator) return;
+      if (!separator) {
+        return;
+      }
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: item,
@@ -217,7 +251,9 @@
     const sections = gsap.utils.toArray(".section--testimonials");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".testimonials-list__item");
-      cards?.length && gsap.effects.fadeInUpBatch(cards);
+      if (cards?.length) {
+        gsap.effects.fadeInUpBatch(cards);
+      }
     });
   }
 
@@ -252,11 +288,15 @@
     });
   }
   function init() {
-    if (!root.classList.contains("has-animations")) return;
+    if (!root.classList.contains("has-animations")) {
+      return;
+    }
     run(animations);
   }
   function whenFontsReady() {
-    if (!document.fonts?.ready) return Promise.resolve();
+    if (!document.fonts?.ready) {
+      return Promise.resolve();
+    }
     return Promise.race([
       document.fonts.ready,
       new Promise((resolve) => setTimeout(resolve, 1e3))
@@ -271,6 +311,8 @@
     animate();
   }
   window.addEventListener("load", () => {
-    if (window.ScrollTrigger) ScrollTrigger.refresh();
+    if (window.ScrollTrigger) {
+      ScrollTrigger.refresh();
+    }
   });
 })();

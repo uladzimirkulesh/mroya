@@ -6,6 +6,9 @@ export function sectionKeepReading() {
 
 	sections.forEach( ( section ) => {
 		const cards = section.querySelectorAll( '.wp-block-post' );
-		cards?.length && gsap.effects.fadeInUpBatch( cards );
+
+		if ( cards?.length ) {
+			gsap.effects.fadeInUpBatch( cards );
+		}
 	} );
 }

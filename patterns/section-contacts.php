@@ -76,21 +76,27 @@
 						<!-- wp:group {"style":{"spacing":{"blockGap":"0.13rem"}},"layout":{"type":"default"}} -->
 						<div class="wp-block-group">
 							<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}},"fontSize":"medium"} -->
-							<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><?php
-							printf(
-								/* translators: "Contact phone" text. */
-								esc_html__( 'Phone: %s', 'mroya' ),
-								'<a href="' . esc_url( __( 'tel:42012345678', 'mroya' ) ) . '">+420 123-456-78</a>' )
-							?></p>
+							<p class="has-medium-font-size" style="font-style:normal;font-weight:500">
+								<?php
+								printf(
+									/* translators: "Contact phone" text. */
+									esc_html__( 'Phone: %s', 'mroya' ),
+									'<a href="' . esc_url( __( 'tel:42012345678', 'mroya' ) ) . '">+420 123-456-78</a>'
+								)
+								?>
+							</p>
 							<!-- /wp:paragraph -->
 
 							<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}},"fontSize":"medium"} -->
-							<p class="has-medium-font-size" style="font-style:normal;font-weight:500"><?php
-							printf(
-								/* translators: "Contact mail" text. */
-								esc_html__( 'Email: %s', 'mroya' ),
-								'<a href="' . esc_url( __( 'mailto:hello@yoursite.com', 'mroya' ) ) . '">hello@yoursite.com</a>' )
-							?></p>
+							<p class="has-medium-font-size" style="font-style:normal;font-weight:500">
+								<?php
+								printf(
+									/* translators: "Contact mail" text. */
+									esc_html__( 'Email: %s', 'mroya' ),
+									'<a href="' . esc_url( __( 'mailto:hello@yoursite.com', 'mroya' ) ) . '">hello@yoursite.com</a>'
+								)
+								?>
+							</p>
 							<!-- /wp:paragraph -->
 						</div>
 						<!-- /wp:group -->

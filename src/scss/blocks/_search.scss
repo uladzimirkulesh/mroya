@@ -2,7 +2,6 @@
 Search
 -------------------------------------------------------*/
 .wp-block-search {
-
 	&__inside-wrapper {
 		position: relative;
 		margin-top: 0;
@@ -18,9 +17,7 @@ Search
 
 	// Icon button
 	&__icon-button {
-
 		.wp-block-search {
-
 			&__button {
 				padding-left: 0.875rem;
 				padding-right: 0.875rem;
@@ -30,9 +27,7 @@ Search
 
 	// Button inside
 	&__button-inside {
-
 		.wp-block-search {
-
 			&__inside-wrapper {
 				padding: 0;
 				background-color: transparent;
@@ -58,9 +53,7 @@ Search
 
 		// Icon button
 		&.wp-block-search__icon-button {
-
 			.wp-block-search {
-
 				&__input {
 					padding-right: 4rem !important;
 				}
@@ -69,9 +62,7 @@ Search
 
 		// Text button
 		&.wp-block-search__text-button {
-
 			.wp-block-search {
-
 				&__input {
 					padding-right: 6rem !important;
 				}
@@ -86,11 +77,8 @@ Search
 
 	// Button only
 	&__button-only {
-
 		&:not(.wp-block-search__searchfield-hidden) {
-
 			.wp-block-search {
-
 				&__button {
 					margin-left: 0.75rem;
 				}

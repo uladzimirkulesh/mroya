@@ -2,7 +2,6 @@
 Comments pagination
 -------------------------------------------------------*/
 .wp-block-comments-pagination {
-
 	> .wp-block-comments-pagination-next,
 	> .wp-block-comments-pagination-numbers,
 	> .wp-block-comments-pagination-previous {
@@ -11,7 +10,6 @@ Comments pagination
 
 	// Numbers
 	.wp-block-comments-pagination-numbers {
-
 		> * {
 			padding-left: 0.25rem;
 			padding-right: 0.25rem;
@@ -29,10 +27,8 @@ Comments pagination
 	}
 
 	.wp-block-comments-pagination-previous {
-
 		&:hover,
 		&:focus {
-
 			.wp-block-comments-pagination-previous-arrow {
 				transform: translateX(-0.25rem);
 			}
@@ -40,10 +36,8 @@ Comments pagination
 	}
 
 	.wp-block-comments-pagination-next {
-
 		&:hover,
 		&:focus {
-
 			.wp-block-comments-pagination-next-arrow {
 				transform: translateX(0.25rem);
 			}

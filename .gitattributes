@@ -27,6 +27,12 @@
 .github/ export-ignore
 .gitignore export-ignore
 
+# Development configuration
+.prettierignore export-ignore
+.prettierrc.сjs export-ignore
+eslint.config.mjs export-ignore
+phpcs.xml.dist export-ignore
+
 # Package files
 package-lock.json export-ignore
 README.md export-ignore

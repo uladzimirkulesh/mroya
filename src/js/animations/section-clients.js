@@ -6,6 +6,9 @@ export function sectionClients() {
 
 	sections.forEach( ( section ) => {
 		const cards = section.querySelectorAll( '.clients-list__item' );
-		cards?.length && gsap.effects.fadeInUpBatch( cards );
+
+		if ( cards?.length ) {
+			gsap.effects.fadeInUpBatch( cards );
+		}
 	} );
 }

@@ -52,7 +52,7 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 			get_parent_theme_file_uri( 'assets/js/screen' . $suffix . '.js' ),
 			array(
 				'jquery',
-				'wp-i18n'
+				'wp-i18n',
 			),
 			$version,
 			true
@@ -70,7 +70,7 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 				get_parent_theme_file_uri( 'assets/css/animations' . $suffix . '.css' ),
 				array(
 					'mroya-style',
-					'mroya-premium-screen'
+					'mroya-premium-screen',
 				),
 				$version
 			);
@@ -86,7 +86,7 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 				get_parent_theme_file_uri( 'assets/js/animations' . $suffix . '.js' ),
 				array(
 					'mroya-screen',
-					'mroya-premium-screen'
+					'mroya-premium-screen',
 				),
 				$version,
 				true
@@ -135,7 +135,7 @@ if ( ! function_exists( 'mroya_editor_assets' ) ) :
 				'wp-blocks',
 				'wp-dom-ready',
 				'wp-edit-post',
-				'wp-i18n'
+				'wp-i18n',
 			),
 			wp_get_theme()->get( 'Version' ),
 			true
@@ -159,7 +159,7 @@ if ( ! function_exists( 'mroya_template_part_areas' ) ) :
 			'area_tag'    => 'header',
 			'label'       => esc_html__( 'Page header', 'mroya' ),
 			'description' => esc_html__( 'Header area for archive pages.', 'mroya' ),
-			'icon'        => 'layout'
+			'icon'        => 'layout',
 		);
 
 		return $areas;

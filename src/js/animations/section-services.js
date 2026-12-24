@@ -9,15 +9,19 @@ export function sectionServices() {
 		const items = servicesList?.querySelectorAll( '.services-list__item' );
 
 		// Let's animate
-		servicesList && items.forEach( ( item ) => {
-			animateItem( item );
-		} );
+		if ( servicesList ) {
+			items.forEach( ( item ) => {
+				animateItem( item );
+			} );
+		}
 	} );
 
 	// Animate item
 	function animateItem( item ) {
 		const separator = item.querySelector( '.wp-block-separator' );
-		if ( ! separator ) return;
+		if ( ! separator ) {
+			return;
+		}
 
 		// Let's animate
 		const tl = gsap.timeline( {
@@ -26,7 +30,7 @@ export function sectionServices() {
 				start: ScrollTrigger.defaults().start,
 				toggleActions: 'play none none none',
 				once: true,
-			}
+			},
 		} );
 
 		// Initial state of the vertical line
@@ -43,7 +47,7 @@ export function sectionServices() {
 			{
 				width: '100%',
 				duration: 1.2,
-			}
+			},
 		);
 
 		// Vertical line starts at 50%
@@ -53,7 +57,7 @@ export function sectionServices() {
 				'--services-line-scale': 1,
 				duration: 0.9,
 			},
-			'<0.3'
+			'<0.3',
 		);
 
 		return () => {

@@ -8,7 +8,9 @@ export function sectionAwards() {
 		const awardsBlock = section.querySelector( '.awards-list' );
 		const awards = awardsBlock?.children;
 
-		if ( ! awards.length ) return;
+		if ( ! awards.length ) {
+			return;
+		}
 
 		// Let's animate
 		ScrollTrigger.create( {

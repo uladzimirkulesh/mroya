@@ -2,17 +2,15 @@
 Accordion
 -------------------------------------------------------*/
 .wp-block-accordion {
-
 	.wp-block-accordion-item {
 		margin-top: 0;
-		border-top : 1px solid var(--wp--preset--color--contrast-4);
+		border-top: 1px solid var(--wp--preset--color--contrast-4);
 
 		&:last-child {
-			border-bottom : 1px solid var(--wp--preset--color--contrast-4);
+			border-bottom: 1px solid var(--wp--preset--color--contrast-4);
 		}
 
 		&.is-open {
-
 			.wp-block-accordion-panel {
 				margin-top: 0.75rem;
 				margin-bottom: 1.5rem;
@@ -32,7 +30,6 @@ Accordion
 			gap: 0.75rem;
 
 			&:hover {
-
 				.wp-block-accordion-heading__toggle-title {
 					text-decoration: none;
 				}
@@ -72,16 +69,13 @@ Accordion
 	}
 
 	.wp-block-accordion-item.is-open {
-
 		> .wp-block-accordion-heading {
-
 			.wp-block-accordion-heading__toggle-icon {
 				transform: none;
 			}
 		}
 
 		.wp-block-accordion-heading__toggle-icon {
-
 			&::before {
 				transform: rotate(135deg);
 			}

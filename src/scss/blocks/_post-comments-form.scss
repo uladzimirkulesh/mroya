@@ -16,7 +16,10 @@ Post comments form
 	margin-bottom: 0.5rem;
 
 	font-size: var(--wp--preset--font-size--xxx-large);
-	letter-spacing: var(--wp--custom--typography--letter-spacing--xxx-large, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--xxx-large,
+		inherit
+	);
 	line-height: var(--wp--custom--typography--line-height--xxx-large, inherit);
 
 	small {
@@ -24,18 +27,23 @@ Post comments form
 
 		font-size: var(--wp--preset--font-size--normal);
 		letter-spacing: -0.02em;
-		line-height: var(--wp--custom--typography--line-height--normal, inherit);
+		line-height: var(
+			--wp--custom--typography--line-height--normal,
+			inherit
+		);
 	}
 }
 
 .comment-form {
-
 	.comment-notes,
 	.logged-in-as {
 		color: var(--wp--preset--color--contrast-3);
 		font-size: var(--wp--preset--font-size--small);
 		font-weight: 450;
-		letter-spacing: var(--wp--custom--typography--letter-spacing--small, inherit);
+		letter-spacing: var(
+			--wp--custom--typography--letter-spacing--small,
+			inherit
+		);
 		line-height: var(--wp--custom--typography--line-height--small, inherit);
 	}
 
@@ -54,7 +62,6 @@ Post comments form
 }
 
 .wp-block-post-comments-form {
-
 	textarea {
 		height: 8lh;
 	}
@@ -71,7 +78,6 @@ Post comments form
 
 .comment-form-author,
 .comment-form-email {
-
 	@include mixins.media("break-small") {
 		width: 49%;
 		float: left;
@@ -80,7 +86,6 @@ Post comments form
 }
 
 .comment-form-author {
-
 	@include mixins.media("break-small") {
 		margin-right: 2%;
 	}
@@ -88,7 +93,6 @@ Post comments form
 
 .comment-form-url,
 .wp-block-post-comments-form .comment-form-cookies-consent {
-
 	@include mixins.media("break-small") {
 		clear: both;
 	}

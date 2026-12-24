@@ -1,20 +1,15 @@
 /*-------------------------------------------------------
 Animations
 -------------------------------------------------------*/
-@use "sass:meta";
-
-// Hidden start states apply only when the "has-animations" class is set.
-html.has-animations {
-	@include meta.load-css("animations/section-contact");
-	@include meta.load-css("animations/section-contacts");
-	@include meta.load-css("animations/section-features");
-	@include meta.load-css("animations/section-testimonials");
-	@include meta.load-css("animations/section-services");
-	@include meta.load-css("animations/section-mission");
-	@include meta.load-css("animations/section-clients");
-	@include meta.load-css("animations/section-team");
-	@include meta.load-css("animations/section-about");
-	@include meta.load-css("animations/section-awards");
-	@include meta.load-css("animations/section-keep-reading");
-	@include meta.load-css("animations/page-archive");
-}
+@use "animations/section-contact";
+@use "animations/section-contacts";
+@use "animations/section-features";
+@use "animations/section-testimonials";
+@use "animations/section-services";
+@use "animations/section-mission";
+@use "animations/section-clients";
+@use "animations/section-team";
+@use "animations/section-about";
+@use "animations/section-awards";
+@use "animations/section-keep-reading";
+@use "animations/page-archive";

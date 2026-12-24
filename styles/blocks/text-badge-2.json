@@ -3,10 +3,7 @@
 	"version": 3,
 	"title": "Badge 2",
 	"slug": "text-badge-2",
-	"blockTypes": [
-		"core/heading",
-		"core/paragraph"
-	],
+	"blockTypes": ["core/heading", "core/paragraph"],
 	"styles": {
 		"color": {
 			"text": "var:preset|color|contrast",

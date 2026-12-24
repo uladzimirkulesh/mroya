@@ -8,7 +8,7 @@ const scss = sassPlugin();
 
 const sharedOptions = {
 	bundle: true,
-	plugins: [scss],
+	plugins: [ scss ],
 	loader: {
 		'.woff': 'copy',
 		'.woff2': 'copy',
@@ -59,7 +59,7 @@ async function buildAll() {
 			outdir: 'assets/css',
 		} ),
 		buildPair( {
-			entryPoints: ['src/scss/style.scss'],
+			entryPoints: [ 'src/scss/style.scss' ],
 			outdir: '.',
 		} ),
 	] );
@@ -72,9 +72,11 @@ if ( isWatch ) {
 	await buildAll();
 
 	watch( 'src', { recursive: true }, async ( _, filename ) => {
-		if ( !filename ) return;
+		if ( ! filename ) {
+			return;
+		}
 
-		console.log( `Changed: ${filename}` );
+		console.log( `Changed: ${ filename }` );
 		await buildAll().catch( console.error );
 	} );
 } else {
