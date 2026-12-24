@@ -12,7 +12,7 @@ export function pageArchive() {
 
 	const posts = gsap.utils.toArray( '.wp-block-post-template.is-layout-grid .wp-block-post' );
 
-	if ( posts.lengt ) {
+	if ( posts.length ) {
 		gsap.effects.fadeInUpBatch( posts, { batchMax: 3 } );
 	}
 }
