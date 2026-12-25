@@ -29,7 +29,7 @@
 
 # Development configuration
 .prettierignore export-ignore
-.prettierrc.сjs export-ignore
+.prettierrc.cjs export-ignore
 eslint.config.mjs export-ignore
 phpcs.xml.dist export-ignore
 
