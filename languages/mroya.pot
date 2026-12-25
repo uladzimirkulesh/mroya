@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Uladzimir Kulesh <hello@mroya.eu>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-25T08:20:22+00:00\n"
-"Project-Id-Version: Mroya WordPress Theme 2.2.0\n"
+"POT-Creation-Date: 2026-12-25T17:21:34+00:00\n"
+"Project-Id-Version: Mroya WordPress Theme 2.2.2\n"
 "Report-Msgid-Bugs-To: hello@mroya.eu\n"
 "X-Domain: mroya\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -40,35 +40,35 @@ msgstr ""
 msgid "https://mroya.eu/"
 msgstr ""
 
-#: functions.php:162
+#: functions.php:160
 msgid "Page header"
 msgstr ""
 
-#: functions.php:163
+#: functions.php:161
 msgid "Header area for archive pages."
 msgstr ""
 
-#: functions.php:183
+#: functions.php:181
 msgid "Page Headers"
 msgstr ""
 
-#: functions.php:184
+#: functions.php:182
 msgid "A collection of archive header patterns."
 msgstr ""
 
-#: functions.php:191
+#: functions.php:189
 msgid "Pages"
 msgstr ""
 
-#: functions.php:192
+#: functions.php:190
 msgid "A collection of full page layouts."
 msgstr ""
 
-#: functions.php:199
+#: functions.php:197
 msgid "Sections"
 msgstr ""
 
-#: functions.php:200
+#: functions.php:198
 msgid "A collection of section patterns."
 msgstr ""
 
@@ -129,7 +129,7 @@ msgstr ""
 
 #: inc/theme-info.php:98
 msgctxt "Theme info page button text"
-msgid "Prebuild Demos"
+msgid "Showcase"
 msgstr ""
 
 #: inc/theme-info.php:103
@@ -703,7 +703,7 @@ msgstr ""
 
 #: patterns/section-contacts.php:45
 msgctxt "Contacts list item title"
-msgid "Adress"
+msgid "Address"
 msgstr ""
 
 #: patterns/section-contacts.php:51

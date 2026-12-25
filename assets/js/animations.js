@@ -47,7 +47,7 @@
     sections.forEach((section) => {
       const awardsBlock = section.querySelector(".awards-list");
       const awards = awardsBlock?.children;
-      if (!awards.length) {
+      if (!awards?.length) {
         return;
       }
       ScrollTrigger.create({

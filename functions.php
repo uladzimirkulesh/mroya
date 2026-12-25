@@ -51,7 +51,6 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 			'mroya-screen',
 			get_parent_theme_file_uri( 'assets/js/screen' . $suffix . '.js' ),
 			array(
-				'jquery',
 				'wp-i18n',
 			),
 			$version,
@@ -134,7 +133,6 @@ if ( ! function_exists( 'mroya_editor_assets' ) ) :
 			array(
 				'wp-blocks',
 				'wp-dom-ready',
-				'wp-edit-post',
 				'wp-i18n',
 			),
 			wp_get_theme()->get( 'Version' ),
@@ -221,7 +219,7 @@ if ( ! function_exists( 'mroya_related_posts' ) ) :
 			return $query;
 		}
 
-		$current_post_id = get_the_ID();
+		$current_post_id = get_queried_object_id();
 
 		if ( ! $current_post_id ) {
 			return $query;

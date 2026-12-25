@@ -95,7 +95,7 @@ if ( ! function_exists( 'mroya_theme_info_page' ) ) {
 					<p class="submit">
 						<a href="<?php echo esc_url( MROYA_URI ); ?>" class="button button-primary" target="_blank"><?php echo esc_html_x( 'Theme Homepage', 'Theme info page button text', 'mroya' ); ?></a>
 
-						<a href="<?php echo esc_url( MROYA_SHOWCASE ); ?>" class="button" target="_blank"><?php echo esc_html_x( 'Prebuild Demos', 'Theme info page button text', 'mroya' ); ?></a>
+						<a href="<?php echo esc_url( MROYA_SHOWCASE ); ?>" class="button" target="_blank"><?php echo esc_html_x( 'Showcase', 'Theme info page button text', 'mroya' ); ?></a>
 					</p>
 				</div>
 

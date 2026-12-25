@@ -8,7 +8,7 @@ export function sectionAwards() {
 		const awardsBlock = section.querySelector( '.awards-list' );
 		const awards = awardsBlock?.children;
 
-		if ( ! awards.length ) {
+		if ( ! awards?.length ) {
 			return;
 		}
 

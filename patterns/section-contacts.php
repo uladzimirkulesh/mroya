@@ -42,7 +42,7 @@
 					<!-- wp:group {"layout":{"type":"default"}} -->
 					<div class="wp-block-group">
 						<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"}}}},"textColor":"contrast-3","fontSize":"small"} -->
-						<p class="has-contrast-3-color has-text-color has-link-color has-small-font-size"><?php echo esc_html_x( 'Adress', 'Contacts list item title', 'mroya' ); ?></p>
+						<p class="has-contrast-3-color has-text-color has-link-color has-small-font-size"><?php echo esc_html_x( 'Address', 'Contacts list item title', 'mroya' ); ?></p>
 						<!-- /wp:paragraph -->
 
 						<!-- wp:group {"style":{"spacing":{"blockGap":"0.13rem"}},"layout":{"type":"default"}} -->
