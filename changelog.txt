@@ -1,3 +1,6 @@
+2.2.1: Dec 25, 2026
+- FIX: .gitattributes.
+
 2.2.0: Dec 24, 2026
 - IMPROVEMENT: Code formatting.
 
