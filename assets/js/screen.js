@@ -33,38 +33,37 @@
     sidebarOpenButton.setAttribute("aria-label", wp.i18n.__("Open Sidebar", "mroya"));
     sidebarOpenButton.innerHTML = `<span>${wp.i18n.__("Open Sidebar", "mroya")}</span>`;
     main.appendChild(sidebarOpenButton);
-    let state = sidebar.setAttribute("data-sidebar", "closed");
-    const sidebarToggles = document.querySelectorAll(".sidebar-opener, .sidebar-close a, .sidebar__overlay");
-    const openSidebar = () => {
-      body.setAttribute("data-sidebar", "opened");
-      sidebar.setAttribute("data-sidebar", "opened");
-    };
-    const closeSidebar = () => {
-      body.setAttribute("data-sidebar", "closed");
-      sidebar.setAttribute("data-sidebar", "closed");
-    };
-    sidebarToggles.forEach((toggle) => {
-      toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-controls", "widgets");
-      toggle.addEventListener("click", (e) => {
-        e.preventDefault();
-        state = sidebar.getAttribute("data-sidebar");
-        if (state === "opened") {
-          closeSidebar();
-        } else {
-          openSidebar();
+    sidebar.setAttribute("data-sidebar", "closed");
+    sidebarOpenButton.setAttribute("aria-expanded", "false");
+    sidebarOpenButton.setAttribute("aria-controls", "widgets");
+    let lastFocused = null;
+    const setSidebar = (isOpen) => {
+      const state = isOpen ? "opened" : "closed";
+      body.setAttribute("data-sidebar", state);
+      sidebar.setAttribute("data-sidebar", state);
+      sidebarOpenButton.setAttribute("aria-expanded", String(isOpen));
+      Array.from(sidebar.parentElement.children).forEach((el) => {
+        if (el !== sidebar) {
+          el.inert = isOpen;
         }
-        sidebarToggles.forEach((toggleEl) => {
-          toggleEl.setAttribute("aria-expanded", toggleEl.getAttribute("aria-expanded") === "false" ? "true" : "false");
-        });
+      });
+      if (isOpen) {
+        lastFocused = sidebarOpenButton;
+        setTimeout(() => sidebar.querySelector(".sidebar-close a")?.focus(), 100);
+      } else {
+        lastFocused?.focus();
+      }
+    };
+    sidebarOpenButton.addEventListener("click", () => setSidebar(true));
+    sidebar.querySelectorAll(".sidebar-close a, .sidebar__overlay").forEach((el) => {
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        setSidebar(false);
       });
     });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && sidebar.getAttribute("data-sidebar") === "opened") {
-        closeSidebar();
-        sidebarToggles.forEach((toggle) => {
-          toggle.setAttribute("aria-expanded", "false");
-        });
+        setSidebar(false);
       }
     });
     const footer = document.querySelector(".footer");

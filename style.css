@@ -134,7 +134,7 @@ label,
   font-weight: var(--wp--custom--typography--label-font-weight, 400);
   letter-spacing: var(--wp--custom--typography--letter-spacing--small, inherit);
 }
-:not(.wp-block-more) > input:not([type=checkbox]):not([type=submit]),
+:not(.wp-block-more) > input:not(:where([type=checkbox], [type=submit], [type=radio], [type=range], [type=file], [type=color], [type=button], [type=reset], [type=image], [type=hidden])),
 textarea,
 select {
   appearance: none;
@@ -154,18 +154,18 @@ select {
   box-shadow: inset 0 1px 3px 0 var(--wp--preset--color--contrast-5);
   transition: all 0.25s ease-in-out;
 }
-:not(.wp-block-more) > input:not([type=checkbox]):not([type=submit]):hover,
+:not(.wp-block-more) > input:not(:where([type=checkbox], [type=submit], [type=radio], [type=range], [type=file], [type=color], [type=button], [type=reset], [type=image], [type=hidden])):hover,
 textarea:hover,
 select:hover {
   border-color: var(--wp--custom--color--input--hover--border, var(--wp--preset--color--contrast-4));
 }
-:not(.wp-block-more) > input:not([type=checkbox]):not([type=submit]):focus,
+:not(.wp-block-more) > input:not(:where([type=checkbox], [type=submit], [type=radio], [type=range], [type=file], [type=color], [type=button], [type=reset], [type=image], [type=hidden])):focus,
 textarea:focus,
 select:focus {
-  border-color: var(--wp--custom--color--input--focus--border, color-mix(in srgb, var(--wp--preset--color--contrast-4) 85%, var(--wp--preset--color--contrast)));
+  border-color: var(--wp--custom--color--input--focus--border, color-mix(in srgb, var(--wp--preset--color--contrast-4) 80%, var(--wp--preset--color--contrast)));
   outline: none;
 }
-:not(.wp-block-more) > input:not([type=checkbox]):not([type=submit]),
+:not(.wp-block-more) > input:not(:where([type=checkbox], [type=submit], [type=radio], [type=range], [type=file], [type=color], [type=button], [type=reset], [type=image], [type=hidden])),
 textarea {
   display: block;
   width: 100%;

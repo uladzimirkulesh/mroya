@@ -25,6 +25,19 @@ Additional functionality, including advanced GSAP-powered animations, can be add
 3. Click "Activate" to use your new theme right away.
 4. Navigate to "Appearance > Editor" in your admin panel and customize to taste.
 
+== Frequently Asked Questions ==
+
+= How do I show my blog posts on a separate page? =
+
+By default, Mroya displays a ready-made landing page. To use your own homepage and a separate blog page:
+
+1. Go to "Pages > Add New" and create two pages, for example "Home" and "Blog". Leave "Blog" empty.
+2. Edit the "Home" page: add your content, or insert the "Default home page" pattern to keep the landing page design. In the page settings, select the "Blank template (style 2)" template and publish the page.
+3. Go to "Settings > Reading", select "A static page", then choose "Home" as the Homepage and "Blog" as the Posts page. Save the changes.
+4. Go to "Appearance > Editor > Templates" and open the "Blog Home" template.
+5. In the template settings, open the design (or "Replace template") options and select "Blog home template".
+6. Click "Save".
+
 == Copyright ==
 
 Mroya WordPress Theme, Copyright 2026 Uladzimir Kulesh.

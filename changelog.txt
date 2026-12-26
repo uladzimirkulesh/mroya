@@ -6,6 +6,11 @@
 - FIX: section-contacts.php.
 - FIX: theme-info.php.
 - FIX: header.php.
+- FIX: Search form.
+- FIX: _forms.scss.
+- FIX: core/categories in theme.json.
+- IMPROVEMENT: sidebar.js.
+- IMPROVEMENT: readme.txt.
 
 2.2.1: Dec 25, 2026
 - FIX: .gitattributes.

@@ -43,7 +43,9 @@ label,
 /*
 Inputs
 */
-:not(.wp-block-more) > input:not([type="checkbox"]):not([type="submit"]),
+$text-input: ':not(.wp-block-more) > input:not(:where([type="checkbox"], [type="submit"], [type="radio"], [type="range"], [type="file"], [type="color"], [type="button"], [type="reset"], [type="image"], [type="hidden"]))';
+
+#{$text-input},
 textarea,
 select {
 	appearance: none;
@@ -88,7 +90,7 @@ select {
 			--wp--custom--color--input--focus--border,
 			color-mix(
 				in srgb,
-				var(--wp--preset--color--contrast-4) 85%,
+				var(--wp--preset--color--contrast-4) 80%,
 				var(--wp--preset--color--contrast)
 			)
 		);
@@ -96,7 +98,7 @@ select {
 	}
 }
 
-:not(.wp-block-more) > input:not([type="checkbox"]):not([type="submit"]),
+#{$text-input},
 textarea {
 	display: block;
 	width: 100%;

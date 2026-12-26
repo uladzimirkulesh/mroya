@@ -975,7 +975,7 @@
 						}
 					}
 				},
-				"css": "&.wp-block-categories-list { list-style: none; } & li { display: flex; justify-content: space-between; flex-wrap: wrap; padding-bottom: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--wp--preset--color--contrast-4); & li:last-child { border-bottom: 1px solid var(--wp--preset--color--contrast-4); } & ul.children { flex: 1 1 100%; padding-top: 0.75rem; padding-left: 1.5rem; } & ul.children li:last-child { border-bottom: 0; padding-bottom: 0; } }"
+				"css": "&.wp-block-categories-list { list-style: none; } & li { display: flex; justify-content: space-between; flex-wrap: wrap; padding-bottom: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--wp--preset--color--contrast-4); } & li:last-child { border-bottom: 1px solid var(--wp--preset--color--contrast-4); } & ul.children { flex: 1 1 100%; padding-top: 0.75rem; padding-left: 1.5rem; } & ul.children li:last-child { border-bottom: 0; padding-bottom: 0; }"
 			},
 			"core/latest-comments": {
 				"spacing": {
