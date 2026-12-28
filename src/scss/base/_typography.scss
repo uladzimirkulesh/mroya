@@ -1,0 +1,101 @@
+/*-------------------------------------------------------
+Typography
+-------------------------------------------------------*/
+.has-xx-small-font-size {
+	line-height: var(--wp--custom--typography--line-height--xx-small, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--xx-small,
+		inherit
+	);
+}
+
+.has-x-small-font-size {
+	line-height: var(--wp--custom--typography--line-height--x-small, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--x-small,
+		inherit
+	);
+}
+
+.has-small-font-size {
+	line-height: var(--wp--custom--typography--line-height--small, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--small,
+		inherit
+	);
+}
+
+.has-normal-font-size {
+	line-height: var(--wp--custom--typography--line-height--normal, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--normal,
+		inherit
+	);
+}
+
+.has-medium-font-size {
+	line-height: var(--wp--custom--typography--line-height--medium, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--medium,
+		inherit
+	);
+}
+
+.has-large-font-size {
+	line-height: var(--wp--custom--typography--line-height--large, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--large,
+		inherit
+	);
+}
+
+.has-x-large-font-size {
+	line-height: var(--wp--custom--typography--line-height--x-large, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--x-large,
+		inherit
+	);
+}
+
+.has-xx-large-font-size {
+	line-height: var(--wp--custom--typography--line-height--xx-large, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--xx-large,
+		inherit
+	);
+}
+
+.has-xxx-large-font-size {
+	line-height: var(--wp--custom--typography--line-height--xxx-large, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--xxx-large,
+		inherit
+	);
+}
+
+.has-xxxx-large-font-size {
+	line-height: var(
+		--wp--custom--typography--line-height--xxxx-large,
+		inherit
+	);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--xxxx-large,
+		inherit
+	);
+}
+
+.has-huge-font-size {
+	line-height: var(--wp--custom--typography--line-height--huge, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--huge,
+		inherit
+	);
+}
+
+.has-display-font-size {
+	line-height: var(--wp--custom--typography--line-height--display, inherit);
+	letter-spacing: var(
+		--wp--custom--typography--letter-spacing--display,
+		inherit
+	);
+}

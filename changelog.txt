@@ -1,4 +1,4 @@
-2.2.2: Dec 25, 2026
+2.2.2: Dec 28, 2026
 - FIX: section-testimonials.php.
 - FIX: section-awards.js.
 - FIX: functions.php.
@@ -11,6 +11,7 @@
 - FIX: core/categories in theme.json.
 - IMPROVEMENT: sidebar.js.
 - IMPROVEMENT: readme.txt.
+- MOVED: Form styles from scss files to theme.json.
 
 2.2.1: Dec 25, 2026
 - FIX: .gitattributes.

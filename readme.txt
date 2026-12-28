@@ -2,8 +2,9 @@
 
 Contributors: Uladzimir Kulesh
 Tags: one-column, two-columns, three-columns, four-columns, grid-layout, wide-blocks, custom-colors, custom-header, custom-logo, custom-menu, featured-images, sticky-post, threaded-comments, full-site-editing, template-editing, block-patterns, block-styles, style-variations, editor-style, translation-ready, blog
-Requires at least: 7.1
+Requires at least: 7.2
 Tested up to: 7.2
+Requires PHP: 7.4
 Version: 2.2.2
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
@@ -40,19 +41,40 @@ By default, Mroya displays a ready-made landing page. To use your own homepage a
 
 == Copyright ==
 
-Mroya WordPress Theme, Copyright 2026 Uladzimir Kulesh.
-Mroya is distributed under the terms of the GNU General Public License v2 or later.
+Mroya WordPress Theme, (C) 2026 Uladzimir Kulesh.
+Mroya is distributed under the terms of the GNU GPL.
 
-Images used in screenshot.png and placeholder.webp - an images by Uladzimir Kulesh (https://mroya.eu/), licensed under Creative Commons Zero https://creativecommons.org/publicdomain/zero/1.0/
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 2 of the License, or
+(at your option) any later version.
 
-== Credits ==
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+== Images ==
+
+Title: screenshot.png
+Author: Uladzimir Kulesh (https://mroya.eu/)
+License: CC0 1.0 Universal - dedicated to the public domain by the author.
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+
+Title: assets/images/*.webp
+Author: Uladzimir Kulesh (https://mroya.eu/)
+License: CC0 1.0 Universal - dedicated to the public domain by the author.
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+
+=== Fonts ===
+
+Inter
+Copyright 2016 Rasmus Andersson (https://rsms.me/)
+License: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL
+Source: https://rsms.me/inter/
+
+== Icons ==
 
 Material Design icons, Copyright Google
 License: Apache license version 2.0
 Source: https://material.io/tools/icons/
-
-=== Fonts ===
-
-Inter, Copyright 2016 Rasmus Andersson (RSMS), https://rsms.me/
-License: SIL Open Font License, Version 1.1, http://scripts.sil.org/OFL
-Source: https://rsms.me/inter/
