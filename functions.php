@@ -31,7 +31,7 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 	 */
 	function mroya_assets() {
 		$suffix  = defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ? '' : '.min';
-		$version = wp_get_theme()->get( 'Version' );
+		$version = wp_get_theme( get_template() )->get( 'Version' );
 
 		// Enqueue main stylesheet.
 		wp_enqueue_style(
@@ -127,15 +127,22 @@ if ( ! function_exists( 'mroya_editor_assets' ) ) :
 	function mroya_editor_assets() {
 		$suffix = defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ? '' : '.min';
 
+		$src     = 'assets/js/editor' . $suffix . '.js';
+		$version = wp_get_theme( get_template() )->get( 'Version' );
+
+		if ( is_child_theme() && file_exists( get_stylesheet_directory() . '/' . $src ) ) {
+			$version = wp_get_theme()->get( 'Version' );
+		}
+
 		wp_enqueue_script(
 			'mroya-editor',
-			get_theme_file_uri( 'assets/js/editor' . $suffix . '.js' ),
+			get_theme_file_uri( $src ),
 			array(
 				'wp-blocks',
 				'wp-dom-ready',
 				'wp-i18n',
 			),
-			wp_get_theme()->get( 'Version' ),
+			$version,
 			true
 		);
 
@@ -219,6 +226,10 @@ if ( ! function_exists( 'mroya_related_posts' ) ) :
 			return $query;
 		}
 
+		if ( ! is_singular( 'post' ) ) {
+			return $query;
+		}
+
 		$current_post_id = get_queried_object_id();
 
 		if ( ! $current_post_id ) {
@@ -231,7 +242,14 @@ if ( ! function_exists( 'mroya_related_posts' ) ) :
 			$query['category__in'] = $post_categories;
 		}
 
-		$query['post__not_in'] = array( $current_post_id );
+		$query['post__not_in'] = array_values(
+			array_unique(
+				array_merge(
+					(array) ( $query['post__not_in'] ?? array() ),
+					array( $current_post_id )
+				)
+			)
+		);
 
 		return $query;
 	}
