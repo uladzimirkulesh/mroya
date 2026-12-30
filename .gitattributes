@@ -28,6 +28,7 @@
 .gitignore export-ignore
 
 # Development configuration
+AGENTS.md export-ignore
 .prettierignore export-ignore
 .prettierrc.cjs export-ignore
 eslint.config.mjs export-ignore
