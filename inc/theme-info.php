@@ -37,7 +37,7 @@ if ( ! function_exists( 'mroya_theme_info_styles' ) ) {
 			'mroya-theme-info',
 			get_parent_theme_file_uri( $src ),
 			array(),
-			wp_get_theme()->get( 'Version' )
+			wp_get_theme( get_template() )->get( 'Version' )
 		);
 		wp_style_add_data(
 			'mroya-theme-info',
