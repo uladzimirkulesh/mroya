@@ -11,8 +11,8 @@ Mroya is translation-ready and uses the WordPress internationalization (i18n) sy
 = Installation instructions =
 
 1. Ensure you have the following tools installed:
-- Node.js (https://nodejs.org/),
-- npm (https://www.npmjs.com/ - comes with Node.js).
+- Node.js `^22.22.2` (https://nodejs.org/).
+- npm `~10.9.8` (https://www.npmjs.com/).
 - PHP (https://www.php.net/).
 - WP-CLI (https://wp-cli.org/).
 
@@ -21,6 +21,16 @@ Mroya is translation-ready and uses the WordPress internationalization (i18n) sy
 3. Run `npm ci` to install all Node.js dependencies from package-lock.json.
 
 4. Make sure WP-CLI is available by running `wp --info` in your terminal.
+
+= Development environment =
+
+Node.js and npm are required for theme development only. You can use Mroya in WordPress without either tool.
+
+The verified baseline is Node.js 22.22.3 and npm 10.9.8. Before installing dependencies, run `node --version` and `npm --version` in the terminal you plan to use. Different shells and the VS Code integrated terminal may use different PATH settings.
+
+The `devEngines` section in package.json tells npm to check both versions before installing dependencies or running scripts. If either version falls outside the ranges above, npm stops with `EBADDEVENGINES`. Versions of npm before 10.9.0 do not support this check. Running Node.js directly (for example, `node build.js`) bypasses it.
+
+After updating either tool, verify the versions again, run `npm ci`, `npm ls`, `npm run lint:all` and `npm run build`, and compare the generated assets with the verified baseline.
 
 = ESLint dependency compatibility =
 
