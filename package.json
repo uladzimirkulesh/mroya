@@ -17,6 +17,18 @@
 		"url": "git+https://github.com/uladzimirkulesh/mroya.git"
 	},
 	"type": "module",
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": "^22.22.2",
+			"onFail": "error"
+		},
+		"packageManager": {
+			"name": "npm",
+			"version": "~10.9.8",
+			"onFail": "error"
+		}
+	},
 	"scripts": {
 		"watch": "node build.js --watch",
 		"build": "node build.js",
