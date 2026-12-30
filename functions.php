@@ -62,14 +62,14 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 		 * and only if the Mroya Premium plugin is installed
 		 * and activated.
 		 */
-		if ( ! is_child_theme() && wp_script_is( 'mroya-premium-screen', 'registered' ) ) {
+		if ( ! is_child_theme() && wp_script_is( 'mroya-animations-screen', 'registered' ) ) {
 			// Animations stylesheet.
 			wp_enqueue_style(
 				'mroya-animations',
 				get_parent_theme_file_uri( 'assets/css/animations' . $suffix . '.css' ),
 				array(
 					'mroya-style',
-					'mroya-premium-screen',
+					'mroya-animations-screen',
 				),
 				$version
 			);
@@ -85,7 +85,7 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 				get_parent_theme_file_uri( 'assets/js/animations' . $suffix . '.js' ),
 				array(
 					'mroya-screen',
-					'mroya-premium-screen',
+					'mroya-animations-screen',
 				),
 				$version,
 				true
