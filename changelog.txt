@@ -1,3 +1,8 @@
+Unreleased
+- FIX: Use the owning theme version for frontend, editor, and admin assets.
+- FIX: Resolve the posts page URL through WordPress in the Keep Reading pattern.
+- FIX: Restrict related post queries to single posts and preserve existing exclusions.
+
 2.2.2: Dec 28, 2026
 - FIX: section-testimonials.php.
 - FIX: section-awards.js.
