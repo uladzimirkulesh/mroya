@@ -41,5 +41,16 @@
 		"eslint": "^10.17.0",
 		"prettier": "^3.10.3",
 		"sass": "^1.109.0"
+	},
+	"overrides": {
+		"eslint-plugin-import": {
+			"eslint": "$eslint"
+		},
+		"eslint-plugin-jsx-a11y": {
+			"eslint": "$eslint"
+		},
+		"eslint-plugin-react": {
+			"eslint": "$eslint"
+		}
 	}
 }
