@@ -18,7 +18,7 @@ Mroya is translation-ready and uses the WordPress internationalization (i18n) sy
 
 2. Download or clone this repository: https://github.com/uladzimirkulesh/mroya. You'll want to add it to your local WordPress `wp-content/themes/` directory.
 
-3. Type `npm install` into the command line, and press the [return] key, to install all Node.js dependencies.
+3. Run `npm ci` to install all Node.js dependencies from package-lock.json.
 
 4. Make sure WP-CLI is available by running `wp --info` in your terminal.
 
