@@ -22,6 +22,16 @@ Mroya is translation-ready and uses the WordPress internationalization (i18n) sy
 
 4. Make sure WP-CLI is available by running `wp --info` in your terminal.
 
+= ESLint dependency compatibility =
+
+Mroya uses ESLint 10 with the WordPress ESLint Plugin. Temporary npm overrides are applied to eslint-plugin-import, eslint-plugin-jsx-a11y, and eslint-plugin-react because their published peer dependency ranges do not yet include ESLint 10.
+
+These overrides follow the approach used by WordPress Gutenberg and have been validated against Mroya's locked dependency tree without disabling existing linting rules.
+
+Use `npm ci` to install the dependencies recorded in package-lock.json.
+
+Reconsider each override when the corresponding upstream plugin officially supports the installed ESLint version. Verify clean installation, dependency compatibility, linting and build output before removing it.
+
 = Usage instructions =
 
 1. After making a changes, run `npm run build` from within the theme directory to regenerate files with your new changes.
