@@ -8,6 +8,10 @@ Mroya fully supports the WordPress Site Editor and follows modern development be
 
 Additional functionality, including advanced GSAP-powered animations, can be added through an optional premium companion plugin while keeping the core theme lightweight.
 
+### AI agent support
+
+The theme includes `AGENTS.md` in its installable package to help AI coding assistants understand Mroya's architecture, extension points, and safety conventions. It covers both upstream development and site customization. Site owners should prefer the Site Editor or a child theme rather than modifying the installed parent theme directly. See [CONTRIBUTING.md](CONTRIBUTING.md) for the complete Git repository's development workflow.
+
 ### Asset ownership and child themes
 
 Parent-owned frontend and admin assets use the parent theme version. The editor script supports child theme overrides and uses the version of the theme providing the selected script file (including the `SCRIPT_DEBUG` variant).
