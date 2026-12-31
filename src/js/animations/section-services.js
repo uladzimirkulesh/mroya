@@ -46,10 +46,11 @@ export function sectionServices() {
 		tl.fromTo(
 			separator,
 			{
-				width: 0,
+				scaleX: 0,
+				transformOrigin: 'left center',
 			},
 			{
-				width: '100%',
+				scaleX: 1,
 				duration: 1.2,
 			},
 		);
