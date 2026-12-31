@@ -17,3 +17,17 @@ Parent-owned frontend and admin assets use the parent theme version. The editor 
 The All Stories link uses the WordPress posts archive URL. If no separate posts page is assigned, WordPress returns the home URL. Previously saved copies of the pattern are not updated automatically.
 
 The `related-posts` Query Loop identifier applies the related-post filter only on single standard posts. The filter uses the current post categories when available and excludes the current post while preserving existing post exclusions.
+
+### Form styling
+
+Global form element styles are defined in `theme.json`. The Search block references the global text input border, padding, and focus border color through `ref` values. Search-specific layout and button positioning remain in `src/scss/blocks/_search.scss`. Form child spacing and textarea resizing are scoped to comment forms; other forms control their own layout.
+
+### Default home and fallback templates
+
+Both `templates/home.html` and `templates/index.html` intentionally use the `mroya/template-home-default` landing page pattern. A child theme can override these templates and reference the existing `mroya/template-home-blog` pattern to display a posts index instead. Saved Site Editor templates take precedence over theme files.
+
+### Section 1 color palette
+
+The `section-1` block style variation in `styles/sections/section-1.json` locally overrides the semantic color presets for the dark section and its descendants. Global palette changes alone do not replace these explicit section colors. A child theme can override the variation with its own `styles/sections/section-1.json` file, preserving the `section-1` slug and supported block types.
+
+Page and single post title patterns explicitly use the `contrast` preset so their color follows the section palette. Previously saved template customizations are not automatically updated.
