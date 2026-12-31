@@ -32,7 +32,7 @@
 						</div>
 						<!-- /wp:group -->
 
-						<!-- wp:post-title {"textAlign":"center","level":1} /-->
+						<!-- wp:post-title {"textAlign":"center","level":1,"textColor":"contrast"} /-->
 
 						<!-- wp:group {"className":"entry-meta","layout":{"type":"flex","justifyContent":"center","orientation":"horizontal","flexWrap":"wrap"}} -->
 						<div class="wp-block-group entry-meta">

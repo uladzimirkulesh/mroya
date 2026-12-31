@@ -26,7 +26,7 @@
 				<div class="wp-block-cover__inner-container">
 					<!-- wp:group {"align":"wide","layout":{"type":"constrained","contentSize":"960px","wideSize":"100%"}} -->
 					<div class="wp-block-group alignwide">
-						<!-- wp:post-title {"textAlign":"center","level":1} /-->
+						<!-- wp:post-title {"textAlign":"center","level":1,"textColor":"contrast"} /-->
 					</div>
 					<!-- /wp:group -->
 				</div>
