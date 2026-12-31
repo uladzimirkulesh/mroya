@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Uladzimir Kulesh <hello@mroya.eu>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-31T08:49:55+00:00\n"
-"Project-Id-Version: Mroya WordPress Theme 2.2.2\n"
+"POT-Creation-Date: 2026-12-31T18:24:18+00:00\n"
+"Project-Id-Version: Mroya WordPress Theme 2.3.0\n"
 "Report-Msgid-Bugs-To: hello@mroya.eu\n"
 "X-Domain: mroya\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -40,35 +40,35 @@ msgstr ""
 msgid "https://mroya.eu/"
 msgstr ""
 
-#: functions.php:179
+#: functions.php:176
 msgid "Page header"
 msgstr ""
 
-#: functions.php:180
+#: functions.php:177
 msgid "Header area for archive pages."
 msgstr ""
 
-#: functions.php:200
+#: functions.php:197
 msgid "Page Headers"
 msgstr ""
 
-#: functions.php:201
+#: functions.php:198
 msgid "A collection of archive header patterns."
 msgstr ""
 
-#: functions.php:208
+#: functions.php:205
 msgid "Pages"
 msgstr ""
 
-#: functions.php:209
+#: functions.php:206
 msgid "A collection of full page layouts."
 msgstr ""
 
-#: functions.php:216
+#: functions.php:213
 msgid "Sections"
 msgstr ""
 
-#: functions.php:217
+#: functions.php:214
 msgid "A collection of section patterns."
 msgstr ""
 
@@ -134,12 +134,12 @@ msgstr ""
 
 #: inc/theme-info.php:103
 msgctxt "Theme info column right title"
-msgid "Mroya Premium Plugin"
+msgid "Mroya Animations"
 msgstr ""
 
 #: inc/theme-info.php:105
 msgctxt "Theme info page text"
-msgid "Mroya Premium unlocks the full potential of the Mroya theme and its child themes with smooth, professional animations."
+msgid "Mroya Animations is an independent, optional plugin that adds smooth, professional animations to WordPress themes, including Mroya."
 msgstr ""
 
 #: inc/theme-info.php:107
@@ -169,7 +169,7 @@ msgstr ""
 
 #: inc/theme-info.php:116
 msgctxt "Theme info page text"
-msgid "Upgrade to Premium and make your website unforgettable!"
+msgid "Enhance your website with optional animations."
 msgstr ""
 
 #: inc/theme-info.php:119
