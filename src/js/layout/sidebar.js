@@ -13,6 +13,8 @@ export function initSidebar() {
 		return;
 	}
 
+	const ownerDocument = sidebar.ownerDocument;
+
 	// Preserve the existing anchor when it is unique.
 	const ids = new Set(
 		Array.from( document.querySelectorAll( '[id]' ) )
@@ -53,7 +55,7 @@ export function initSidebar() {
 	const inertElements = [];
 
 	const updateOpenerVisibility = () => {
-		sidebarOpenButton.classList.toggle( 'hidden', footerVisible && ! isOpen && document.activeElement !== sidebarOpenButton );
+		sidebarOpenButton.classList.toggle( 'hidden', footerVisible && ! isOpen && ownerDocument.activeElement !== sidebarOpenButton );
 	};
 
 	const getTabbableElements = () => {
@@ -87,7 +89,7 @@ export function initSidebar() {
 		const closeButton = tabbable.find( ( el ) => closeButtons.includes( el ) );
 		panel.scrollTop = 0;
 		( closeButton || tabbable[ 0 ] || panel ).focus( { preventScroll: true } );
-		if ( ! panel.contains( document.activeElement ) ) {
+		if ( ! panel.contains( ownerDocument.activeElement ) ) {
 			panel.focus( { preventScroll: true } );
 		}
 	};
@@ -110,7 +112,7 @@ export function initSidebar() {
 		const tabbable = getTabbableElements();
 		const first = tabbable[ 0 ];
 		const last = tabbable[ tabbable.length - 1 ];
-		const active = document.activeElement;
+		const active = ownerDocument.activeElement;
 
 		if ( ! first ) {
 			e.preventDefault();
@@ -162,7 +164,7 @@ export function initSidebar() {
 			// Keep the opener visible while returning keyboard focus to it.
 			sidebarOpenButton.classList.remove( 'hidden' );
 			sidebarOpenButton.focus( { preventScroll: true } );
-			if ( document.activeElement !== sidebarOpenButton ) {
+			if ( ownerDocument.activeElement !== sidebarOpenButton ) {
 				if ( ! main.hasAttribute( 'tabindex' ) ) {
 					main.setAttribute( 'tabindex', '-1' );
 					main.addEventListener( 'blur', () => main.removeAttribute( 'tabindex' ), { once: true } );
