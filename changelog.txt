@@ -1,4 +1,6 @@
 Unreleased
+- FIX: Manage custom animations with the Mroya Animations 3.0 API and respect dynamic reduced motion.
+- FIX: Keep content accessible when theme animation assets or initialization fail.
 - FIX: Use the owning theme version for frontend, editor, and admin assets.
 - FIX: Resolve the posts page URL through WordPress in the Keep Reading pattern.
 - FIX: Restrict related post queries to single posts and preserve existing exclusions.

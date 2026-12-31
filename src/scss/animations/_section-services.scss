@@ -1,15 +1,9 @@
 /*-------------------------------------------------------
 Section "Services"
 -------------------------------------------------------*/
-html.has-animations .section--services {
-	.services-list {
-		&__item {
-			--services-line-scale: 0;
-
-			&::after {
-				transform: scaleY(var(--services-line-scale));
-				transform-origin: top center;
-			}
-		}
+@media (prefers-reduced-motion: no-preference) {
+	.services-list__item.mroya-theme-services-animated::after {
+		transform: scaleY(var(--services-line-scale, 1));
+		transform-origin: top center;
 	}
 }

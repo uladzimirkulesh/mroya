@@ -1,0 +1,16 @@
+/*-------------------------------------------------------
+Reveal animations
+-------------------------------------------------------*/
+@media (prefers-reduced-motion: no-preference) {
+	.mroya-theme-reveal {
+		// Keep unrevealed targets in the keyboard navigation order.
+		opacity: 0;
+
+		&:focus-within {
+			// Override inline animation styles while a target contains focus.
+			opacity: 1 !important;
+			visibility: visible !important;
+			transform: none !important;
+		}
+	}
+}

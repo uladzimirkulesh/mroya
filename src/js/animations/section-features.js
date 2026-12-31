@@ -1,3 +1,5 @@
+import { revealBatch } from './reveal';
+
 /*-------------------------------------------------------
 Section "Features"
 -------------------------------------------------------*/
@@ -8,7 +10,7 @@ export function sectionFeatures() {
 		const cards = section.querySelectorAll( '.featured-list__item' );
 
 		if ( cards?.length ) {
-			gsap.effects.fadeInUpBatch( cards );
+			revealBatch( cards );
 		}
 	} );
 }

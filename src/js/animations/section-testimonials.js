@@ -1,3 +1,5 @@
+import { revealBatch } from './reveal';
+
 /*-------------------------------------------------------
 Section "Testimonials"
 -------------------------------------------------------*/
@@ -8,7 +10,7 @@ export function sectionTestimonials() {
 		const cards = section.querySelectorAll( '.testimonials-list__item' );
 
 		if ( cards?.length ) {
-			gsap.effects.fadeInUpBatch( cards );
+			revealBatch( cards );
 		}
 	} );
 }

@@ -1,3 +1,5 @@
+import { revealBatch } from './reveal';
+
 /*-------------------------------------------------------
 Section "Clients"
 -------------------------------------------------------*/
@@ -8,7 +10,7 @@ export function sectionClients() {
 		const cards = section.querySelectorAll( '.clients-list__item' );
 
 		if ( cards?.length ) {
-			gsap.effects.fadeInUpBatch( cards );
+			revealBatch( cards );
 		}
 	} );
 }

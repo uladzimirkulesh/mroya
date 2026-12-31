@@ -2,7 +2,7 @@ import * as Animate from './animations/index';
 
 const root = document.documentElement;
 
-// Reveal animations; these depend on the "has-animations" class.
+// Animations owned by the theme, not by the plugin helpers.
 const animations = [
 	Animate.pageArchive,
 	Animate.pageSingular,
@@ -22,27 +22,76 @@ const animations = [
 	Animate.sectionTestimonials,
 ];
 
-// Run each init in isolation, so one failure does not stop the rest.
-function run( fns ) {
-	fns.forEach( ( fn ) => {
-		try {
-			fn();
-		} catch ( error ) {
-			console.error( error );
-
-			// A failed init must not leave content hidden.
-			root.classList.remove( 'has-animations' );
-		}
-	} );
-}
-
 function init() {
-	// No class means no hidden start states.
-	if ( ! root.classList.contains( 'has-animations' ) ) {
+	if ( ! window.gsap?.matchMedia || ! window.ScrollTrigger ) {
 		return;
 	}
 
-	run( animations );
+	const media = gsap.matchMedia();
+
+	// Register even if the plugin starts with reduced motion enabled.
+	media.add( '(prefers-reduced-motion: no-preference)', () => {
+		let context;
+		let failed = false;
+		let disposed = false;
+
+		function cleanup() {
+			if ( context ) {
+				context.revert();
+				context = undefined;
+			}
+		}
+
+		function sync() {
+			if ( disposed ) {
+				return;
+			}
+
+			// The plugin may become unavailable after its initial setup.
+			if ( ! window.MroyaAnimations || ! root.classList.contains( 'has-animations' ) ) {
+				cleanup();
+				return;
+			}
+
+			if ( context || failed ) {
+				return;
+			}
+
+			context = gsap.context( () => {} );
+
+			context.add( () => {
+				try {
+					animations.forEach( ( fn ) => fn() );
+				} catch ( error ) {
+					failed = true;
+					console.error( error );
+				}
+			} );
+
+			// Revert partially initialized effects without changing plugin state.
+			if ( failed ) {
+				cleanup();
+			}
+		}
+
+		// Observe the documented availability class, not internal plugin events.
+		const observer = new window.MutationObserver( sync );
+		observer.observe( root, {
+			attributes: true,
+			attributeFilter: [ 'class' ],
+		} );
+
+		// Let the plugin finish processing the motion change first. The theme
+		// context is independent of the media context so it can be reverted
+		// when the plugin becomes unavailable without a media-query change.
+		window.queueMicrotask( sync );
+
+		return () => {
+			disposed = true;
+			observer.disconnect();
+			cleanup();
+		};
+	} );
 }
 
 // Wait for fonts (text line splitting depends on them), but not forever.
@@ -72,7 +121,7 @@ if ( document.readyState === 'loading' ) {
 
 // Images change the layout, so recalculate the scroll positions once loaded.
 window.addEventListener( 'load', () => {
-	if ( window.ScrollTrigger ) {
+	if ( window.MroyaAnimations && window.ScrollTrigger ) {
 		ScrollTrigger.refresh();
 	}
 } );
