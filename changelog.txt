@@ -1,4 +1,5 @@
 Unreleased
+- PERF: Animate Services separators with scaleX instead of changing their width.
 - FIX: Manage custom animations with the Mroya Animations 3.0 API and respect dynamic reduced motion.
 - FIX: Keep content accessible when theme animation assets or initialization fail.
 - FIX: Use the owning theme version for frontend, editor, and admin assets.
