@@ -811,6 +811,49 @@
 					}
 				}
 			},
+			"core/search": {
+				"elements": {
+					"textInput": {
+						"border": {
+							"color": {
+								"ref": "styles.elements.textInput.border.color"
+							},
+							"radius": {
+								"ref": "styles.elements.textInput.border.radius"
+							},
+							"style": {
+								"ref": "styles.elements.textInput.border.style"
+							},
+							"width": {
+								"ref": "styles.elements.textInput.border.width"
+							}
+						},
+						"spacing": {
+							"padding": {
+								"top": {
+									"ref": "styles.elements.textInput.spacing.padding.top"
+								},
+								"right": {
+									"ref": "styles.elements.textInput.spacing.padding.right"
+								},
+								"bottom": {
+									"ref": "styles.elements.textInput.spacing.padding.bottom"
+								},
+								"left": {
+									"ref": "styles.elements.textInput.spacing.padding.left"
+								}
+							}
+						},
+						":focus": {
+							"border": {
+								"color": {
+									"ref": "styles.elements.textInput.:focus.border.color"
+								}
+							}
+						}
+					}
+				}
+			},
 			"core/separator": {
 				"border": {
 					"top": {
