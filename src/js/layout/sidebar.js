@@ -31,6 +31,9 @@ export function initSidebar() {
 		panel.id = id;
 	}
 
+	// Keep native scrolling inside the sidebar when Lenis is active.
+	panel.setAttribute( 'data-lenis-prevent', '' );
+
 	panel.setAttribute( 'role', 'dialog' );
 	panel.setAttribute( 'tabindex', '-1' );
 	if ( ! panel.hasAttribute( 'aria-label' ) && ! panel.hasAttribute( 'aria-labelledby' ) ) {
