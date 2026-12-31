@@ -87,18 +87,10 @@ body:not(.editor-styles-wrapper) {
 
 			.sidebar__overlay {
 				opacity: 0;
-
-				@media (prefers-reduced-motion: no-preference) {
-					transition: opacity 0.3s ease-out;
-				}
 			}
 
 			.sidebar__widgets {
 				transform: translate(120%, 0);
-
-				@media (prefers-reduced-motion: no-preference) {
-					transition: transform 0.3s ease-out;
-				}
 			}
 		}
 
@@ -114,13 +106,28 @@ body:not(.editor-styles-wrapper) {
 			.sidebar__widgets {
 				transform: translate(0, 0);
 			}
+
+			@media (prefers-reduced-motion: no-preference) {
+				.sidebar__overlay {
+					transition: opacity 0.3s ease-out;
+				}
+
+				.sidebar__widgets {
+					transition: transform 0.3s ease-out;
+				}
+			}
 		}
 
-		// Closed sidebar.
-		&[data-sidebar="closed"] {
-			visibility: hidden;
-			pointer-events: none;
+		// The initial closed state must never animate.
+		&[data-sidebar="closed"]:not([data-sidebar-interacted]) {
+			.sidebar__overlay,
+			.sidebar__widgets {
+				visibility: hidden;
+			}
+		}
 
+		// Animate closing only after the sidebar has actually been opened.
+		&[data-sidebar="closed"][data-sidebar-interacted] {
 			@media (prefers-reduced-motion: no-preference) {
 				transition: visibility 0.3s ease-in-out;
 

@@ -129,6 +129,10 @@ export function initSidebar() {
 		}
 
 		isOpen = open;
+		if ( isOpen ) {
+			// Enable transitions only after the first actual opening.
+			sidebar.setAttribute( 'data-sidebar-interacted', '' );
+		}
 		const state = isOpen ? 'opened' : 'closed';
 		body.setAttribute( 'data-sidebar', state );
 		sidebar.setAttribute( 'data-sidebar', state );
