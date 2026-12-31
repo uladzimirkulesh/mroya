@@ -3,6 +3,11 @@
 /*-------------------------------------------------------
 Sidebar
 -------------------------------------------------------*/
+// Avoid showing the fallback while the frontend script is still initializing.
+:root.mroya-sidebar-pending .sidebar:not([data-sidebar]) {
+	display: none;
+}
+
 .sidebar {
 	width: 100%;
 

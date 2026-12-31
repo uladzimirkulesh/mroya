@@ -68,8 +68,10 @@ Theme layout
 :root .wp-site-blocks {
 	min-height: 100vh;
 	min-height: 100dvh;
+}
 
-	// Keep the unenhanced sidebar before the footer in the page flow.
+// Keep the unenhanced sidebar before the footer in the page flow.
+:root:not(.mroya-sidebar-pending) .wp-site-blocks {
 	&:has(> .sidebar:not([data-sidebar])) {
 		grid-template-rows: auto 1fr auto auto;
 

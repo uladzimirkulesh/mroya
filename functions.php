@@ -46,6 +46,18 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 			get_parent_theme_file_path( 'style' . $suffix . '.css' )
 		);
 
+		// Hide the uninitialized sidebar before the first paint, then allow its fallback once the DOM is ready.
+		wp_enqueue_script( 'mroya-sidebar-bootstrap', false, array(), $version, false );
+		wp_add_inline_script(
+			'mroya-sidebar-bootstrap',
+			'if (document.readyState === "loading") {' .
+			'document.documentElement.classList.add("mroya-sidebar-pending");' .
+			'document.addEventListener("DOMContentLoaded", function () {' .
+			'document.documentElement.classList.remove("mroya-sidebar-pending");' .
+			'}, { once: true });' .
+			'}'
+		);
+
 		// Enqueue screen scripts.
 		wp_enqueue_script(
 			'mroya-screen',
