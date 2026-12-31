@@ -35,16 +35,6 @@ body {
 :where(pre) {
   overflow-x: auto;
 }
-form > * {
-  margin-block-start: var(--wp--style--block-gap);
-  margin-block-end: 0;
-}
-form > :first-child {
-  margin-block-start: 0;
-}
-textarea {
-  resize: vertical;
-}
 .has-xx-small-font-size {
   line-height: var(--wp--custom--typography--line-height--xx-small, inherit);
   letter-spacing: var(--wp--custom--typography--letter-spacing--xx-small, inherit);
@@ -316,6 +306,13 @@ textarea {
   letter-spacing: -0.02em;
   line-height: var(--wp--custom--typography--line-height--normal, inherit);
 }
+form:where(.comment-form) > * {
+  margin-block-start: var(--wp--style--block-gap);
+  margin-block-end: 0;
+}
+form:where(.comment-form) > :first-child {
+  margin-block-start: 0;
+}
 .comment-form .comment-notes,
 .comment-form .logged-in-as {
   color: var(--wp--preset--color--contrast-3);
@@ -336,6 +333,7 @@ textarea {
 }
 .wp-block-post-comments-form textarea {
   height: 8lh;
+  resize: vertical;
 }
 .wp-block-post-comments-form .comment-form-cookies-consent #wp-comment-cookies-consent {
   margin: 0.25em 0.35em 0.25em 0;
