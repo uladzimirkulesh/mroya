@@ -7,7 +7,7 @@
  */
 export function markTargets( targets, className ) {
 	const elements = gsap.utils.toArray( targets ).filter(
-		( element ) => ! element.classList.contains( className )
+		( element ) => ! element.classList.contains( className ),
 	);
 
 	gsap.context().add( () => () => {
@@ -33,7 +33,7 @@ export function prepareReveal( targets ) {
  * Reveal a group using the plugin's native GSAP effect.
  *
  * @param {Array|NodeList|HTMLCollection} targets Animation targets.
- * @param {Object}                         options Effect options.
+ * @param {Object}                        options Effect options.
  */
 export function revealBatch( targets, options = {} ) {
 	const elements = prepareReveal( targets );

@@ -1,4 +1,25 @@
 (() => {
+  // src/js/animations/reveal.js
+  function markTargets(targets, className) {
+    const elements = gsap.utils.toArray(targets).filter(
+      (element) => !element.classList.contains(className)
+    );
+    gsap.context().add(() => () => {
+      elements.forEach((element) => element.classList.remove(className));
+    });
+    elements.forEach((element) => element.classList.add(className));
+    return elements;
+  }
+  function prepareReveal(targets) {
+    return markTargets(targets, "mroya-theme-reveal");
+  }
+  function revealBatch(targets, options = {}) {
+    const elements = prepareReveal(targets);
+    if (elements.length) {
+      gsap.effects.fadeInUpBatch(elements, options);
+    }
+  }
+
   // src/js/animations/page-archive.js
   function pageArchive() {
     if (!document.body.classList.contains("blog") && !document.body.classList.contains("archive") && !document.body.classList.contains("search")) {
@@ -6,7 +27,7 @@
     }
     const posts = gsap.utils.toArray(".wp-block-post-template.is-layout-grid .wp-block-post");
     if (posts.length) {
-      gsap.effects.fadeInUpBatch(posts, { batchMax: 3 });
+      revealBatch(posts, { batchMax: 3 });
     }
   }
 
@@ -46,17 +67,18 @@
     const sections = gsap.utils.toArray(".section--awards");
     sections.forEach((section) => {
       const awardsBlock = section.querySelector(".awards-list");
-      const awards = awardsBlock?.children;
-      if (!awards?.length) {
+      const awards = awardsBlock ? prepareReveal(awardsBlock.children) : [];
+      if (!awards.length) {
         return;
       }
+      const context = gsap.context();
       ScrollTrigger.create({
         trigger: awardsBlock,
-        start: ScrollTrigger.defaults().start,
+        start: window.MroyaAnimations.getConfig().scrollTrigger.start,
         toggleActions: "play none none none",
-        onEnter: () => {
+        onEnter: context.add(null, () => {
           gsap.effects.fadeInUp(awards);
-        },
+        }),
         once: true
       });
     });
@@ -68,7 +90,7 @@
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".clients-list__item");
       if (cards?.length) {
-        gsap.effects.fadeInUpBatch(cards);
+        revealBatch(cards);
       }
     });
   }
@@ -101,7 +123,7 @@
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".featured-list__item");
       if (cards?.length) {
-        gsap.effects.fadeInUpBatch(cards);
+        revealBatch(cards);
       }
     });
   }
@@ -165,7 +187,7 @@
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".wp-block-post");
       if (cards?.length) {
-        gsap.effects.fadeInUpBatch(cards);
+        revealBatch(cards);
       }
     });
   }
@@ -187,7 +209,7 @@
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".members-list__item");
       if (cards?.length) {
-        gsap.effects.fadeInUpBatch(cards);
+        revealBatch(cards);
       }
     });
   }
@@ -212,11 +234,12 @@
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: item,
-          start: ScrollTrigger.defaults().start,
+          start: window.MroyaAnimations.getConfig().scrollTrigger.start,
           toggleActions: "play none none none",
           once: true
         }
       });
+      markTargets([item], "mroya-theme-services-animated");
       gsap.set(item, {
         "--services-line-scale": 0
       });
@@ -238,11 +261,6 @@
         },
         "<0.3"
       );
-      return () => {
-        gsap.set(item, {
-          clearProps: "--services-line-scale"
-        });
-      };
     }
   }
 
@@ -252,7 +270,7 @@
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".testimonials-list__item");
       if (cards?.length) {
-        gsap.effects.fadeInUpBatch(cards);
+        revealBatch(cards);
       }
     });
   }
@@ -277,21 +295,58 @@
     sectionTeam,
     sectionTestimonials
   ];
-  function run(fns) {
-    fns.forEach((fn) => {
-      try {
-        fn();
-      } catch (error) {
-        console.error(error);
-        root.classList.remove("has-animations");
-      }
-    });
-  }
   function init() {
-    if (!root.classList.contains("has-animations")) {
+    if (!window.gsap?.matchMedia || !window.ScrollTrigger) {
       return;
     }
-    run(animations);
+    const media = gsap.matchMedia();
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      let context;
+      let failed = false;
+      let disposed = false;
+      function cleanup() {
+        if (context) {
+          context.revert();
+          context = void 0;
+        }
+      }
+      function sync() {
+        if (disposed) {
+          return;
+        }
+        if (!window.MroyaAnimations || !root.classList.contains("has-animations")) {
+          cleanup();
+          return;
+        }
+        if (context || failed) {
+          return;
+        }
+        context = gsap.context(() => {
+        });
+        context.add(() => {
+          try {
+            animations.forEach((fn) => fn());
+          } catch (error) {
+            failed = true;
+            console.error(error);
+          }
+        });
+        if (failed) {
+          cleanup();
+        }
+      }
+      const observer = new window.MutationObserver(sync);
+      observer.observe(root, {
+        attributes: true,
+        attributeFilter: ["class"]
+      });
+      window.queueMicrotask(sync);
+      return () => {
+        disposed = true;
+        observer.disconnect();
+        cleanup();
+      };
+    });
   }
   function whenFontsReady() {
     if (!document.fonts?.ready) {
@@ -311,7 +366,7 @@
     animate();
   }
   window.addEventListener("load", () => {
-    if (window.ScrollTrigger) {
+    if (window.MroyaAnimations && window.ScrollTrigger) {
       ScrollTrigger.refresh();
     }
   });
