@@ -1,11 +1,11 @@
 === Mroya ===
 
-Contributors: Uladzimir Kulesh
+Contributors: uladzimirkulesh
 Tags: one-column, two-columns, three-columns, four-columns, grid-layout, wide-blocks, custom-colors, custom-header, custom-logo, custom-menu, featured-images, sticky-post, threaded-comments, full-site-editing, template-editing, block-patterns, block-styles, style-variations, editor-style, translation-ready, blog
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 2.2.2
+Version: 2.3.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -19,6 +19,10 @@ Mroya fully supports the WordPress Site Editor and follows modern development be
 
 Additional functionality, including advanced GSAP-powered animations, can be added through an optional premium companion plugin while keeping the core theme lightweight.
 
+== AI agent support ==
+
+Mroya includes AGENTS.md to guide AI coding assistants in both theme development and site customization. Use the Site Editor or a child theme for site-specific changes. CONTRIBUTING.md explains the development workflow for the complete Git repository. The theme does not require AI services or development tools and does not send site data to AI services.
+
 == Installation ==
 
 1. In your admin panel, go to "Appearance > Themes" and click the "Add New" button.
@@ -27,6 +31,10 @@ Additional functionality, including advanced GSAP-powered animations, can be add
 4. Navigate to "Appearance > Editor" in your admin panel and customize to taste.
 
 == Frequently Asked Questions ==
+
+= Is Mroya Animations required? =
+
+No. Mroya works independently of the plugin. The optional theme-specific animation effects use the Mroya Animations 3.0 API; use version 3.0.0 or a version that is compatible with that API. Child themes manage their own custom animation integrations.
 
 = How do I show my blog posts on a separate page? =
 
@@ -52,7 +60,7 @@ the Free Software Foundation, either version 2 of the License, or
 This program is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU General Public License for more details.
+GNU General Public License for more details. The full license text is included in LICENSE.txt.
 
 == Images ==
 
@@ -69,12 +77,15 @@ License URL: https://creativecommons.org/publicdomain/zero/1.0/
 === Fonts ===
 
 Inter
-Copyright 2016 Rasmus Andersson (https://rsms.me/)
-License: This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+License: SIL Open Font License, Version 1.1
+License file: assets/fonts/inter/LICENSE.txt
 Source: https://rsms.me/inter/
 
 == Icons ==
 
 Material Design icons, Copyright Google
-License: Apache license version 2.0
-Source: https://material.io/tools/icons/
+License: Apache License, Version 2.0
+License file: licenses/Apache-2.0.txt
+Source: https://github.com/google/material-design-icons
+The icons are embedded in theme styles as URL-encoded SVG masks with adapted markup and rendering attributes. The icons retain their original license.

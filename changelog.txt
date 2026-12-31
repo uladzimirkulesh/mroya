@@ -1,4 +1,9 @@
-Unreleased
+2.3.0: Dec 31, 2026
+- DOCS: Add AI agent instructions for theme development and site customization, include them in the installable archive, and update the contribution guide.
+- DOCS: Include the full theme and Material Design icon licenses and clarify asset attribution.
+- DOCS: Describe compatibility with the optional Mroya Animations 3.0 API.
+- FIX: Update the theme information page to use the Mroya Animations product name.
+- CHORE: Stabilize the locked JavaScript and PHP development toolchain.
 - PERF: Animate Services separators with scaleX instead of changing their width.
 - FIX: Manage custom animations with the Mroya Animations 3.0 API and respect dynamic reduced motion.
 - FIX: Keep content accessible when theme animation assets or initialization fail.
