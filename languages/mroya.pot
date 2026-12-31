@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: Uladzimir Kulesh <hello@mroya.eu>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-29T20:56:46+00:00\n"
+"POT-Creation-Date: 2026-12-31T08:49:55+00:00\n"
 "Project-Id-Version: Mroya WordPress Theme 2.2.2\n"
 "Report-Msgid-Bugs-To: hello@mroya.eu\n"
 "X-Domain: mroya\n"
@@ -40,35 +40,35 @@ msgstr ""
 msgid "https://mroya.eu/"
 msgstr ""
 
-#: functions.php:160
+#: functions.php:179
 msgid "Page header"
 msgstr ""
 
-#: functions.php:161
+#: functions.php:180
 msgid "Header area for archive pages."
 msgstr ""
 
-#: functions.php:181
+#: functions.php:200
 msgid "Page Headers"
 msgstr ""
 
-#: functions.php:182
+#: functions.php:201
 msgid "A collection of archive header patterns."
 msgstr ""
 
-#: functions.php:189
+#: functions.php:208
 msgid "Pages"
 msgstr ""
 
-#: functions.php:190
+#: functions.php:209
 msgid "A collection of full page layouts."
 msgstr ""
 
-#: functions.php:197
+#: functions.php:216
 msgid "Sections"
 msgstr ""
 
-#: functions.php:198
+#: functions.php:217
 msgid "A collection of section patterns."
 msgstr ""
 
@@ -1328,10 +1328,13 @@ msgctxt "Pattern title"
 msgid "Single posts with featured image"
 msgstr ""
 
-#: assets/js/screen.js:33
-#: assets/js/screen.js:34
-#: src/js/layout/sidebar.js:16
-#: src/js/layout/sidebar.js:17
+#: assets/js/screen.js:47
+#: src/js/layout/sidebar.js:40
+msgid "Sidebar"
+msgstr ""
+
+#: assets/js/screen.js:52
+#: src/js/layout/sidebar.js:47
 msgid "Open Sidebar"
 msgstr ""
 

@@ -5,6 +5,9 @@ Unreleased
 - FIX: Scope form spacing and textarea resizing to comment forms.
 - FIX: Use the contrast preset for page and single post titles.
 - FIX: Reference global text input styles in the Search block.
+- PERF: Batch image border radius synchronization without waiting for image loading.
+- FIX: Improve sidebar accessibility, lifecycle, initial visibility, and the fallback without JavaScript.
+- FIX: Preserve native sidebar scrolling when Lenis is active.
 
 2.2.2: Dec 28, 2026
 - FIX: section-testimonials.php.

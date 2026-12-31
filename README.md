@@ -31,3 +31,15 @@ Both `templates/home.html` and `templates/index.html` intentionally use the `mro
 The `section-1` block style variation in `styles/sections/section-1.json` locally overrides the semantic color presets for the dark section and its descendants. Global palette changes alone do not replace these explicit section colors. A child theme can override the variation with its own `styles/sections/section-1.json` file, preserving the `section-1` slug and supported block types.
 
 Page and single post title patterns explicitly use the `contrast` preset so their color follows the section palette. Previously saved template customizations are not automatically updated.
+
+### Image border radius
+
+WordPress applies image border settings to the image itself. The frontend helper copies the computed radius to the wrappers of `core/image` and `core/post-featured-image` blocks so that clipping and custom styling remain consistent. This is especially important for the featured image scaling effect in the Query Loop. The helper reads all image styles before writing wrapper styles, without waiting for image loading. It runs once during frontend initialization and does not observe later style changes.
+
+### Sidebar
+
+The sidebar uses progressive enhancement. When JavaScript is unavailable or the required markup is missing, the widgets remain in the normal page flow. With JavaScript, the theme enhances the existing `.sidebar` and `.sidebar__widgets` elements as a modal panel, preserving the `.sidebar-close` controls and the existing `widgets` anchor when unique.
+
+The `mroya-sidebar-bootstrap` inline script adds a temporary root class before the page is painted and removes it when the DOM is ready. This prevents the uninitialized panel from flashing during normal loading without permanently hiding the fallback when the frontend script fails to load. Sidebar transitions are enabled only after the first opening and respect the reduced-motion preference.
+
+The panel traps keyboard focus while open, closes with Escape, restores the opener's focus and preserves existing background `inert` states. Its scrollable widget container receives `data-lenis-prevent` during initialization so that native scrolling works with Lenis, without requiring the animation plugin.
