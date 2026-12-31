@@ -1,3 +1,5 @@
+import { revealBatch } from './reveal';
+
 /*-------------------------------------------------------
 Section "Keep Reading"
 -------------------------------------------------------*/
@@ -8,7 +10,7 @@ export function sectionKeepReading() {
 		const cards = section.querySelectorAll( '.wp-block-post' );
 
 		if ( cards?.length ) {
-			gsap.effects.fadeInUpBatch( cards );
+			revealBatch( cards );
 		}
 	} );
 }

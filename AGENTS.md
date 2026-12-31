@@ -46,7 +46,7 @@ Mroya is a standalone WordPress block theme maintained by Mroya Studio and distr
 
 ## Mroya Animations
 
-Mroya Animations is an independent, optional product. Currently, the theme loads its animation assets only when no child theme is active and the `mroya-animations-screen` script is registered. Reveal effects rely on `html.has-animations`. This behavior may evolve through reviewed changes.
+Mroya Animations is an independent, optional product. Currently, the theme loads its animation assets only when no child theme is active and the `mroya-animations-screen` script is registered. The theme checks the plugin's public API and its availability class, owns its custom GSAP context, and applies initial states only to initialized targets. This behavior may evolve through reviewed changes.
 
 - Before changing integration, obtain explicit authorization for cross-repository inspection and review the current plugin repository and documentation.
 - Use documented public plugin interfaces and native GSAP APIs. Do not duplicate GSAP, Lenis, or plugin functionality. Keep these dependencies out of the main frontend bundle.

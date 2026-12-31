@@ -1,3 +1,5 @@
+import { markTargets } from './reveal';
+
 /*-------------------------------------------------------
 Section "Services"
 -------------------------------------------------------*/
@@ -27,13 +29,15 @@ export function sectionServices() {
 		const tl = gsap.timeline( {
 			scrollTrigger: {
 				trigger: item,
-				start: ScrollTrigger.defaults().start,
+				start: window.MroyaAnimations.getConfig().scrollTrigger.start,
 				toggleActions: 'play none none none',
 				once: true,
 			},
 		} );
 
-		// Initial state of the vertical line
+		// Initial state of the vertical line. The context restores both the
+		// custom property and this theme-owned class.
+		markTargets( [ item ], 'mroya-theme-services-animated' );
 		gsap.set( item, {
 			'--services-line-scale': 0,
 		} );
@@ -59,12 +63,5 @@ export function sectionServices() {
 			},
 			'<0.3',
 		);
-
-		return () => {
-			// Cleanup on media query change
-			gsap.set( item, {
-				clearProps: '--services-line-scale',
-			} );
-		};
 	}
 }

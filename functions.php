@@ -69,11 +69,8 @@ if ( ! function_exists( 'mroya_assets' ) ) :
 			true
 		);
 
-		/**
-		 * Enqueue styles and scripts only for the parent theme
-		 * and only if the Mroya Premium plugin is installed
-		 * and activated.
-		 */
+		// Enqueue theme-specific animations only for the parent theme
+		// when the Mroya Animations script is registered.
 		if ( ! is_child_theme() && wp_script_is( 'mroya-animations-screen', 'registered' ) ) {
 			// Animations stylesheet.
 			wp_enqueue_style(

@@ -1,3 +1,5 @@
+import { prepareReveal } from './reveal';
+
 /*-------------------------------------------------------
 Section "Awards"
 -------------------------------------------------------*/
@@ -6,20 +8,21 @@ export function sectionAwards() {
 
 	sections.forEach( ( section ) => {
 		const awardsBlock = section.querySelector( '.awards-list' );
-		const awards = awardsBlock?.children;
+		const awards = awardsBlock ? prepareReveal( awardsBlock.children ) : [];
 
-		if ( ! awards?.length ) {
+		if ( ! awards.length ) {
 			return;
 		}
 
-		// Let's animate
+		const context = gsap.context();
+
 		ScrollTrigger.create( {
 			trigger: awardsBlock,
-			start: ScrollTrigger.defaults().start,
+			start: window.MroyaAnimations.getConfig().scrollTrigger.start,
 			toggleActions: 'play none none none',
-			onEnter: () => {
+			onEnter: context.add( null, () => {
 				gsap.effects.fadeInUp( awards );
-			},
+			} ),
 			once: true,
 		} );
 	} );

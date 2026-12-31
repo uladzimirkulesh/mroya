@@ -43,3 +43,11 @@ The sidebar uses progressive enhancement. When JavaScript is unavailable or the 
 The `mroya-sidebar-bootstrap` inline script adds a temporary root class before the page is painted and removes it when the DOM is ready. This prevents the uninitialized panel from flashing during normal loading without permanently hiding the fallback when the frontend script fails to load. Sidebar transitions are enabled only after the first opening and respect the reduced-motion preference.
 
 The panel traps keyboard focus while open, closes with Escape, restores the opener's focus and preserves existing background `inert` states. Its scrollable widget container receives `data-lenis-prevent` during initialization so that native scrolling works with Lenis, without requiring the animation plugin.
+
+### Mroya Animations integration
+
+The optional animation assets are loaded only when the parent theme is active and the plugin's front-end script handle is registered. Child themes own their custom animation integrations.
+
+The theme uses the public Mroya Animations 3.0 API and native GSAP effects. The theme owns and reverts its custom animation context separately from the plugin's helpers and Lenis. It initializes when motion is allowed and the plugin is available, restores the original DOM and styles on reduced-motion changes or loss of plugin availability, and can initialize again when motion is allowed. A failed initialization reverts the theme effects without changing plugin state.
+
+Reveal targets receive theme-owned initial states only when their animations are initialized; uninitialized or dynamically inserted content remains visible. Keyboard focus inside a reveal target overrides its hidden initial state. The theme does not rely on global GSAP or ScrollTrigger defaults.
