@@ -100,9 +100,9 @@ if ( ! function_exists( 'mroya_theme_info_page' ) ) {
 				</div>
 
 				<div class="column column--right">
-					<h2><?php echo esc_html_x( 'Mroya Premium Plugin', 'Theme info column right title', 'mroya' ); ?></h2>
+					<h2><?php echo esc_html_x( 'Mroya Animations', 'Theme info column right title', 'mroya' ); ?></h2>
 
-					<p class="theme-description"><?php echo esc_html_x( 'Mroya Premium unlocks the full potential of the Mroya theme and its child themes with smooth, professional animations.', 'Theme info page text', 'mroya' ); ?></p>
+					<p class="theme-description"><?php echo esc_html_x( 'Mroya Animations is an independent, optional plugin that adds smooth, professional animations to WordPress themes, including Mroya.', 'Theme info page text', 'mroya' ); ?></p>
 
 					<h3><?php echo esc_html_x( 'Plugin Features', 'Theme info column left title', 'mroya' ); ?></h3>
 
@@ -113,7 +113,7 @@ if ( ! function_exists( 'mroya_theme_info_page' ) ) {
 						<li><?php echo esc_html_x( 'Priority email support.', 'Theme info page text', 'mroya' ); ?></li>
 					</ul>
 
-					<p class="theme-description"><?php echo esc_html_x( 'Upgrade to Premium and make your website unforgettable!', 'Theme info page text', 'mroya' ); ?></p>
+					<p class="theme-description"><?php echo esc_html_x( 'Enhance your website with optional animations.', 'Theme info page text', 'mroya' ); ?></p>
 
 					<p class="submit">
 						<a href="<?php echo esc_url( MROYA_PURCHASE ); ?>" class="button button-primary" target="_blank"><?php echo esc_html_x( 'Purchase Now', 'Theme info page button text', 'mroya' ); ?></a>
