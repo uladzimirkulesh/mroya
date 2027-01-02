@@ -4,6 +4,7 @@ import { markTargets } from './reveal';
 Section "Services"
 -------------------------------------------------------*/
 export function sectionServices() {
+	const { gsap } = window.MroyaAnimations;
 	const sections = gsap.utils.toArray( '.section--services' );
 
 	sections.forEach( ( section ) => {

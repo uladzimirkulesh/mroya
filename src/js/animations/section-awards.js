@@ -4,6 +4,7 @@ import { prepareReveal } from './reveal';
 Section "Awards"
 -------------------------------------------------------*/
 export function sectionAwards() {
+	const { gsap, ScrollTrigger } = window.MroyaAnimations;
 	const sections = gsap.utils.toArray( '.section--awards' );
 
 	sections.forEach( ( section ) => {

@@ -34,7 +34,7 @@ Mroya includes AGENTS.md to guide AI coding assistants in both theme development
 
 = Is Mroya Animations required? =
 
-No. Mroya works independently of the plugin. The optional theme-specific animation effects use the Mroya Animations 3.0 API; use version 3.0.0 or a version that is compatible with that API. Child themes manage their own custom animation integrations.
+No. Mroya works independently of the plugin. The optional theme-specific animation effects require a plugin build exposing gsap, ScrollTrigger and isActive() through window.MroyaAnimations. Without this interface the theme skips these effects. Child themes manage their own custom animation integrations.
 
 = How do I show my blog posts on a separate page? =
 
