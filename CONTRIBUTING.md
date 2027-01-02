@@ -72,7 +72,7 @@ If you use the `wongjn.php-sniffer` extension, open Mroya as the project root an
 
 ## Optional animations
 
-Do not install GSAP or Lenis in the theme. Use the plugin’s `window.MroyaAnimations` API and keep custom animation cleanup in the theme context. Test both `SCRIPT_DEBUG` modes with the plugin active, inactive and initially in reduced motion. Verify that changing motion preferences restores and recreates the theme effects.
+Test Mroya 2.4.0 with Mroya Animations 4.0.0. Do not install GSAP or Lenis in the theme. Use the plugin’s `window.MroyaAnimations` API and keep custom animation cleanup in the theme context. Test both `SCRIPT_DEBUG` modes with the plugin active, inactive and initially in reduced motion. Verify that changing motion preferences restores and recreates the theme effects.
 
 ## ESLint dependency compatibility
 

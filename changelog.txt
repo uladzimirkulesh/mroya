@@ -1,5 +1,5 @@
-Unreleased
-- REFACTOR: Use the optional Mroya Animations bundle API instead of global GSAP and ScrollTrigger objects.
+2.4.0: Jan 02, 2027
+- REFACTOR: Use the optional Mroya Animations 4.0.0 bundle API instead of global GSAP and ScrollTrigger objects.
 
 2.3.0: Dec 31, 2026
 - DOCS: Add AI agent instructions for theme development and site customization, include them in the installable archive, and update the contribution guide.
