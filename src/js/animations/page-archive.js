@@ -4,6 +4,7 @@ import { revealBatch } from './reveal';
 Archive page animations
 -------------------------------------------------------*/
 export function pageArchive() {
+	const { gsap } = window.MroyaAnimations;
 	if (
 		! document.body.classList.contains( 'blog' ) &&
 		! document.body.classList.contains( 'archive' ) &&

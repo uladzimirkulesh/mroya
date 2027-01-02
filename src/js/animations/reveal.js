@@ -6,6 +6,7 @@
  * @return {Element[]} Newly marked elements.
  */
 export function markTargets( targets, className ) {
+	const { gsap } = window.MroyaAnimations;
 	const elements = gsap.utils.toArray( targets ).filter(
 		( element ) => ! element.classList.contains( className ),
 	);
@@ -36,6 +37,7 @@ export function prepareReveal( targets ) {
  * @param {Object}                        options Effect options.
  */
 export function revealBatch( targets, options = {} ) {
+	const { gsap } = window.MroyaAnimations;
 	const elements = prepareReveal( targets );
 
 	if ( elements.length ) {

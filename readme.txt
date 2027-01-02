@@ -5,7 +5,7 @@ Tags: one-column, two-columns, three-columns, four-columns, grid-layout, wide-bl
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 2.3.0
+Version: 2.4.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -34,7 +34,7 @@ Mroya includes AGENTS.md to guide AI coding assistants in both theme development
 
 = Is Mroya Animations required? =
 
-No. Mroya works independently of the plugin. The optional theme-specific animation effects use the Mroya Animations 3.0 API; use version 3.0.0 or a version that is compatible with that API. Child themes manage their own custom animation integrations.
+No. Mroya works independently of the plugin. The optional theme-specific animation effects use Mroya Animations 4.0.0 or a compatible build exposing gsap, ScrollTrigger and isActive() through window.MroyaAnimations. Without this interface the theme skips these effects. Child themes manage their own custom animation integrations.
 
 = How do I show my blog posts on a separate page? =
 

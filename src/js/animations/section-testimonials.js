@@ -4,6 +4,7 @@ import { revealBatch } from './reveal';
 Section "Testimonials"
 -------------------------------------------------------*/
 export function sectionTestimonials() {
+	const { gsap } = window.MroyaAnimations;
 	const sections = gsap.utils.toArray( '.section--testimonials' );
 
 	sections.forEach( ( section ) => {

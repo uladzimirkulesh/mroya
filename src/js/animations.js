@@ -23,10 +23,12 @@ const animations = [
 ];
 
 function init() {
-	if ( ! window.gsap?.matchMedia || ! window.ScrollTrigger ) {
+	const api = window.MroyaAnimations;
+	if ( ! api?.gsap?.matchMedia || ! api.ScrollTrigger || typeof api.isActive !== 'function' ) {
 		return;
 	}
 
+	const { gsap } = api;
 	const media = gsap.matchMedia();
 
 	// Register even if the plugin starts with reduced motion enabled.
@@ -48,7 +50,7 @@ function init() {
 			}
 
 			// The plugin may become unavailable after its initial setup.
-			if ( ! window.MroyaAnimations || ! root.classList.contains( 'has-animations' ) ) {
+			if ( ! api.isActive() ) {
 				cleanup();
 				return;
 			}
@@ -121,7 +123,8 @@ if ( document.readyState === 'loading' ) {
 
 // Images change the layout, so recalculate the scroll positions once loaded.
 window.addEventListener( 'load', () => {
-	if ( window.MroyaAnimations && window.ScrollTrigger ) {
-		ScrollTrigger.refresh();
+	const api = window.MroyaAnimations;
+	if ( api?.isActive?.() ) {
+		api.ScrollTrigger.refresh();
 	}
 } );

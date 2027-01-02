@@ -2,6 +2,7 @@
 Singular page animations
 -------------------------------------------------------*/
 export function pageSingular() {
+	const { gsap } = window.MroyaAnimations;
 	if ( ! document.body.classList.contains( 'wp-singular' ) ) {
 		return;
 	}

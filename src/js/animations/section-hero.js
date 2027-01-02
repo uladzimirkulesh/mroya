@@ -2,6 +2,7 @@
 Section "Hero"
 -------------------------------------------------------*/
 export function sectionHero() {
+	const { gsap } = window.MroyaAnimations;
 	const sections = gsap.utils.toArray( '.section--hero' );
 
 	sections.forEach( ( section ) => {

@@ -2,6 +2,7 @@
 Section "Contact"
 -------------------------------------------------------*/
 export function sectionContact() {
+	const { gsap } = window.MroyaAnimations;
 	const sections = gsap.utils.toArray( '.section--contact' );
 
 	sections.forEach( ( section ) => {

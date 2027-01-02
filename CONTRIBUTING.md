@@ -70,6 +70,10 @@ If you use the `wongjn.php-sniffer` extension, open Mroya as the project root an
 }
 ```
 
+## Optional animations
+
+Test Mroya 2.4.0 with Mroya Animations 4.0.0. Do not install GSAP or Lenis in the theme. Use the plugin’s `window.MroyaAnimations` API and keep custom animation cleanup in the theme context. Test both `SCRIPT_DEBUG` modes with the plugin active, inactive and initially in reduced motion. Verify that changing motion preferences restores and recreates the theme effects.
+
 ## ESLint dependency compatibility
 
 Mroya uses ESLint 10 with the WordPress ESLint Plugin. Temporary npm overrides are applied to `eslint-plugin-import`, `eslint-plugin-jsx-a11y`, and `eslint-plugin-react` because their peer dependency ranges in the locked dependency tree do not include ESLint 10.

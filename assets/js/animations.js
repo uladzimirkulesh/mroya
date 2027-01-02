@@ -1,6 +1,7 @@
 (() => {
   // src/js/animations/reveal.js
   function markTargets(targets, className) {
+    const { gsap } = window.MroyaAnimations;
     const elements = gsap.utils.toArray(targets).filter(
       (element) => !element.classList.contains(className)
     );
@@ -14,6 +15,7 @@
     return markTargets(targets, "mroya-theme-reveal");
   }
   function revealBatch(targets, options = {}) {
+    const { gsap } = window.MroyaAnimations;
     const elements = prepareReveal(targets);
     if (elements.length) {
       gsap.effects.fadeInUpBatch(elements, options);
@@ -22,6 +24,7 @@
 
   // src/js/animations/page-archive.js
   function pageArchive() {
+    const { gsap } = window.MroyaAnimations;
     if (!document.body.classList.contains("blog") && !document.body.classList.contains("archive") && !document.body.classList.contains("search")) {
       return;
     }
@@ -33,6 +36,7 @@
 
   // src/js/animations/page-singular.js
   function pageSingular() {
+    const { gsap } = window.MroyaAnimations;
     if (!document.body.classList.contains("wp-singular")) {
       return;
     }
@@ -53,6 +57,7 @@
 
   // src/js/animations/section-about.js
   function sectionAbout() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--about");
     sections.forEach((section) => {
       const text = section.querySelector(".section__text");
@@ -64,6 +69,7 @@
 
   // src/js/animations/section-awards.js
   function sectionAwards() {
+    const { gsap, ScrollTrigger } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--awards");
     sections.forEach((section) => {
       const awardsBlock = section.querySelector(".awards-list");
@@ -86,6 +92,7 @@
 
   // src/js/animations/section-clients.js
   function sectionClients() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--clients");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".clients-list__item");
@@ -97,6 +104,7 @@
 
   // src/js/animations/section-contact.js
   function sectionContact() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--contact");
     sections.forEach((section) => {
       const img = section.querySelector(".wp-block-cover__image-background");
@@ -108,6 +116,7 @@
 
   // src/js/animations/section-contacts.js
   function sectionContacts() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--contacts");
     sections.forEach((section) => {
       const text = section.querySelector(".section__text");
@@ -119,6 +128,7 @@
 
   // src/js/animations/section-features.js
   function sectionFeatures() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--features");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".featured-list__item");
@@ -130,6 +140,7 @@
 
   // src/js/animations/section-hero.js
   function sectionHero() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--hero");
     sections.forEach((section) => {
       const img = section.querySelector(".wp-block-cover__image-background");
@@ -148,6 +159,7 @@
 
   // src/js/animations/section-hero-2.js
   function sectionHero2() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--hero-2");
     sections.forEach((section) => {
       const cover = section.querySelector(".wp-block-cover");
@@ -165,6 +177,7 @@
 
   // src/js/animations/section-hero-3.js
   function sectionHero3() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--hero-3");
     sections.forEach((section) => {
       const img = section.querySelector(".wp-block-cover__image-background");
@@ -183,6 +196,7 @@
 
   // src/js/animations/section-keep-reading.js
   function sectionKeepReading() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--keep-reading");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".wp-block-post");
@@ -194,6 +208,7 @@
 
   // src/js/animations/section-mission.js
   function sectionMission() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--mission");
     sections.forEach((section) => {
       const img = section.querySelector(".wp-block-cover__image-background");
@@ -205,6 +220,7 @@
 
   // src/js/animations/section-team.js
   function sectionTeam() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--team");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".members-list__item");
@@ -216,6 +232,7 @@
 
   // src/js/animations/section-services.js
   function sectionServices() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--services");
     sections.forEach((section) => {
       const servicesList = section.querySelector(".services-list");
@@ -267,6 +284,7 @@
 
   // src/js/animations/section-testimonials.js
   function sectionTestimonials() {
+    const { gsap } = window.MroyaAnimations;
     const sections = gsap.utils.toArray(".section--testimonials");
     sections.forEach((section) => {
       const cards = section.querySelectorAll(".testimonials-list__item");
@@ -297,9 +315,11 @@
     sectionTestimonials
   ];
   function init() {
-    if (!window.gsap?.matchMedia || !window.ScrollTrigger) {
+    const api = window.MroyaAnimations;
+    if (!api?.gsap?.matchMedia || !api.ScrollTrigger || typeof api.isActive !== "function") {
       return;
     }
+    const { gsap } = api;
     const media = gsap.matchMedia();
     media.add("(prefers-reduced-motion: no-preference)", () => {
       let context;
@@ -315,7 +335,7 @@
         if (disposed) {
           return;
         }
-        if (!window.MroyaAnimations || !root.classList.contains("has-animations")) {
+        if (!api.isActive()) {
           cleanup();
           return;
         }
@@ -367,8 +387,9 @@
     animate();
   }
   window.addEventListener("load", () => {
-    if (window.MroyaAnimations && window.ScrollTrigger) {
-      ScrollTrigger.refresh();
+    const api = window.MroyaAnimations;
+    if (api?.isActive?.()) {
+      api.ScrollTrigger.refresh();
     }
   });
 })();

@@ -6,11 +6,6 @@ export default [
 		languageOptions: {
 			globals: {
 				console: 'readonly',
-				gsap: 'readonly',
-				ScrollTrigger: 'readonly',
-				SplitText: 'readonly',
-				ScrambleTextPlugin: 'readonly',
-				Lenis: 'readonly',
 				Element: 'readonly',
 				IntersectionObserver: 'readonly',
 			},
